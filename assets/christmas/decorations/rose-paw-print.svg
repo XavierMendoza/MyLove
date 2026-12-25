@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 61">
+<defs><radialGradient id="rose-paw-pink" cx="33%" cy="22%" r="81%"><stop offset="0.00" stop-color="#ffdae4"/><stop offset="0.50" stop-color="#e59cbf"/><stop offset="1.00" stop-color="#ad608e"/></radialGradient></defs>
+<style>
+
+@media(prefers-reduced-motion:reduce){ *{animation:none!important} }
+</style>
+<g class="" transform="translate(30 42) scale(1)"><path d="M-17 10q-2-6 4-11 8-12 14-12 7 1 13 12 7 5 4 11-3 6-11 3-7-4-13 0-8 3-11-3Z" fill="url(#rose-paw-pink)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="-18" cy="-14" rx="5.1" ry="7" fill="url(#rose-paw-pink)"/>
+<ellipse cx="-7" cy="-23" rx="5.1" ry="7" fill="url(#rose-paw-pink)"/>
+<ellipse cx="7" cy="-23" rx="5.1" ry="7" fill="url(#rose-paw-pink)"/>
+<ellipse cx="18" cy="-14" rx="5.1" ry="7" fill="url(#rose-paw-pink)"/>
+</g>
+</svg>

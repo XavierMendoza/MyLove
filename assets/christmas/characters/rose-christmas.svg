@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 350">
+<defs><radialGradient id="orange" cx="35%" cy="25%" r="85%"><stop stop-color="#ffd28c" /><stop offset="1" stop-color="#df8154" /></radialGradient><radialGradient id="lobe" cx="35%" cy="25%" r="85%"><stop stop-color="#ffc482" /><stop offset="1" stop-color="#ed9b61" /></radialGradient><radialGradient id="cream" cx="35%" cy="25%" r="85%"><stop stop-color="#fff9e9" /><stop offset="1" stop-color="#dcc8df" /></radialGradient><linearGradient id="purple" x2=".8" y2="1"><stop stop-color="#c4a1d6" /><stop offset="1" stop-color="#80618e" /></linearGradient><linearGradient id="leaf" x2=".8" y2="1"><stop stop-color="#bdc49b" /><stop offset="1" stop-color="#718b79" /></linearGradient><radialGradient id="gold" cx="35%" cy="25%" r="85%"><stop stop-color="#fff0b8" /><stop offset="1" stop-color="#edb87b" /></radialGradient><linearGradient id="pink" x2=".8" y2="1"><stop stop-color="#ffe0dd" /><stop offset="1" stop-color="#d991b4" /></linearGradient><linearGradient id="grey" x2=".8" y2="1"><stop stop-color="#b4b3b7" /><stop offset="1" stop-color="#777b86" /></linearGradient><linearGradient id="white" x2=".8" y2="1"><stop stop-color="#fffaf0" /><stop offset="1" stop-color="#e8dcdb" /></linearGradient><radialGradient id="eye" cx="35%" cy="25%" r="85%"><stop stop-color="#d8dfab" /><stop offset="1" stop-color="#8b9d62" /></radialGradient><pattern id="speckles" width="24" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r=".7" fill="#fff3d9" opacity=".22" /><circle cx="15" cy="12" r=".6" fill="#674268" opacity=".12" /><path d="m8 18 2-1" stroke="#fff3d9" stroke-width=".7" opacity=".2" /></pattern><radialGradient id="rose-cranberry" cx="33%" cy="22%" r="81%"><stop offset="0.00" stop-color="#f49aaf"/><stop offset="0.50" stop-color="#c04a72"/><stop offset="1.00" stop-color="#762746"/></radialGradient><radialGradient id="rose-trim" cx="33%" cy="22%" r="81%"><stop offset="0.00" stop-color="#fffdf4"/><stop offset="0.50" stop-color="#f8e6ec"/><stop offset="1.00" stop-color="#c7a7ce"/></radialGradient><clipPath id="rose-right-paw"><path d="M185 258h60v81h-60Z"/></clipPath><clipPath id="rose-left-paw"><path d="M0 0h181v350H0Z"/></clipPath></defs>
+<style>
+.tail{transform-box:view-box;transform-origin:242px 295px;animation:rose-tail 7.3s ease-in-out -2s infinite}
+.breathing{transform-box:view-box;transform-origin:170px 326px;animation:rose-breath 5.4s ease-in-out -1.8s infinite}
+.ears{transform-box:view-box;transform-origin:170px 105px;animation:rose-ear 9.2s ease-in-out -4s infinite}
+.rose-head{transform-box:view-box;transform-origin:167px 176px;animation:rose-head 8.3s ease-in-out -1.2s infinite}
+.rose-hat{transform-box:view-box;transform-origin:177px 78px;animation:rose-hat 6.7s ease-in-out -2s infinite}
+.rose-pom{transform-box:view-box;transform-origin:249px 86px;animation:rose-pom 3.9s ease-in-out -1s infinite}
+.rose-paw{transform-box:view-box;transform-origin:205px 302px;animation:rose-paw 9s ease-in-out 0s infinite}
+.rose-glance{transform-box:view-box;transform-origin:center;animation:rose-look 9s ease-in-out 0s infinite}
+
+.rose-eyelid{transform-box:fill-box;transform-origin:center;animation:rose-blink 8.7s ease-in-out -1.4s infinite}
+@keyframes rose-tail{22%,63%{transform:rotate(-8deg)}42%{transform:rotate(4deg)}}
+@keyframes rose-breath{50%{transform:scaleY(1.012)}}
+@keyframes rose-ear{70%,78%{transform:rotate(2.1deg)}74%{transform:rotate(-1.4deg)}}
+@keyframes rose-head{50%{transform:rotate(2.3deg)}}
+@keyframes rose-hat{49%{transform:rotate(-2.4deg)}}
+@keyframes rose-pom{50%{transform:rotate(6deg) translateY(2px)}}
+@keyframes rose-glance{30%,48%{transform:translate(1.6px,1px)}}
+@keyframes rose-look{30%,48%{transform:translate(1.6px,1px)}}
+@keyframes rose-paw{0%,25%,55%,100%{transform:none}39%,42%{transform:translate(8px, -7px)}}
+@keyframes rose-blink{0%,24%,29%,56%,71%,100%{transform:scaleY(1)}26%{transform:scaleY(.12)}63%,66%{transform:scaleY(.1)}}
+
+@media(prefers-reduced-motion:reduce){ *{animation:none!important} }
+</style>
+<ellipse cx="183" cy="335" rx="130" ry="13" fill="#30243e" opacity=".2" />
+<g id="tail" class="tail"><path d="M234 295c39 12 64-6 60-29-2-14-15-20-21-31-7-11-3-25 7-23 11 2 4 13 14 21 39 30 36 70 0 84-17 7-36 8-62 0" fill="url(#grey)" stroke="#71677c" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M249 307q48 9 56-21" fill="none" stroke="#beb9c1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="m280 224 2 5m8 9 4 5" fill="none" stroke="#747580" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+</g><g class="breathing"><path d="M122 159C101 172 90 200 85 230 74 245 70 282 82 309c20 30 147 27 166-2 14-33 1-80-13-105-8-17-22-34-37-43Z" fill="url(#grey)" stroke="#71677c" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M129 166q-16 18-19 33l-8 16 11-3-12 24 10-6q-10 21-6 47 0 47 49 47h42q35-8 29-46-1-27-12-43l10 5-12-23 9 3-15-26-6-29Z" fill="url(#white)" stroke="#d1c1c6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<g clip-path="url(#rose-left-paw)"><path d="M111 243q-13 32-12 71-17 10-8 18 9 7 47 1 7-3 5-14l2-64M191 251l-1 67q-5 12 5 15 26 8 45-1 8-8-8-17 1-40-11-70" fill="url(#white)" stroke="#b5a5b3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M105 326v7m10-7v7m11-7v7m74-7v7m11-7v7m11-7v7" fill="none" stroke="#c4b5bf" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+</g><path d="M92 269q-6 17 0 28m143-42q8 21 6 37m-112-93-5 7m14-10-3 8m59-5 4 7m-33 19 2 9" fill="none" stroke="#c9bcc4" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<g class="rose-paw"><g clip-path="url(#rose-right-paw)"><path d="M111 243q-13 32-12 71-17 10-8 18 9 7 47 1 7-3 5-14l2-64M191 251l-1 67q-5 12 5 15 26 8 45-1 8-8-8-17 1-40-11-70" fill="url(#white)" stroke="#b5a5b3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M105 326v7m10-7v7m11-7v7m74-7v7m11-7v7m11-7v7" fill="none" stroke="#c4b5bf" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+</g></g><g class="rose-head"><g id="ears" class="ears"><path d="M101 109C94 83 78 39 86 33c9-6 37 15 54 42m48-4c15-17 41-41 48-35 6 7-5 54-5 70" fill="url(#grey)" stroke="#71677c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M96 48q20 11 30 28l-21 11Z" fill="url(#pink)" stroke="#b18ca4" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="m222 51-22 29 21 7Z" fill="url(#pink)" stroke="#b18ca4" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="m98 55 4 21m119-19-4 20" fill="none" stroke="#f2d2d5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+</g><path d="M102 97C112 70 135 65 160 65c30-2 57 10 69 33l8 22 5 14-8-2 7 15-9-2c-5 22-34 44-67 45-35-1-59-20-67-39l-12-7 10-4-8-10 10-3q-4-14 4-30Z" fill="url(#white)" stroke="#71677c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M102 98C114 69 140 63 163 66l8 5-6 9-3 12-7 9-3 15-7 13q-14 8-29 2l-20-6q-1-13 6-27ZM171 71c17-8 45 3 58 27l8 22 5 14-8-2 7 15-9-2q-18 10-35-1l-14-15-15-10 4-14-1-10 5-12Z" fill="url(#grey)" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M116 92q12-11 23-10m-23 18 10-5m67-8q15 3 22 13m-16 0 8 3m-48-28-3 10" fill="none" stroke="#c4c0c5" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<g class="rose-eyelid"><path d="M108 119q13-15 34 0-7 23-25 15-7-4-9-15Z" fill="#e7e4c7" stroke="#5f5867" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<g class="rose-glance"><ellipse cx="126" cy="122" rx="10" ry="12" fill="url(#eye)" />
+<ellipse cx="127" cy="122" rx="5" ry="11" fill="#373846" />
+<ellipse cx="124" cy="118" rx="2.8" ry="3.6" fill="#fffcf1" />
+<ellipse cx="130" cy="127" rx="1.3" ry="1.4" fill="#e8f0c9" />
+</g></g><g class="rose-eyelid"><path d="M183 121q17-18 35-4-1 17-16 19-12 0-19-15Z" fill="#e7e4c7" stroke="#5f5867" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<g class="rose-glance"><ellipse cx="202" cy="123" rx="10" ry="12" fill="url(#eye)" />
+<ellipse cx="203" cy="123" rx="5" ry="11" fill="#373846" />
+<ellipse cx="200" cy="119" rx="2.8" ry="3.6" fill="#fffcf1" />
+<ellipse cx="206" cy="128" rx="1.3" ry="1.4" fill="#e8f0c9" />
+</g></g><path d="M151 149q16-9 29 0l-12 12q-6-2-17-12Z" fill="url(#pink)" stroke="#ac8099" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M157 147q8-3 14-1" fill="none" stroke="#ffe5df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M168 160v6q-7 9-16 1m16-1q8 9 16 0" fill="none" stroke="#947588" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M155 178q13 5 25-1" fill="none" stroke="#d6c7cd" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="144" cy="154" rx="15" ry="9" fill="#fffaf2" opacity=".7" />
+<ellipse cx="190" cy="154" rx="13" ry="9" fill="#fffaf2" opacity=".7" />
+<ellipse cx="141" cy="150" rx="0.8" ry="0.8" fill="#b7a7b5" />
+<ellipse cx="146" cy="155" rx="0.8" ry="0.8" fill="#b7a7b5" />
+<ellipse cx="138" cy="157" rx="0.8" ry="0.8" fill="#b7a7b5" />
+<ellipse cx="190" cy="150" rx="0.8" ry="0.8" fill="#b7a7b5" />
+<ellipse cx="185" cy="155" rx="0.8" ry="0.8" fill="#b7a7b5" />
+<ellipse cx="194" cy="157" rx="0.8" ry="0.8" fill="#b7a7b5" />
+<path d="M143 153q-30-11-53-7m54 12q-31-3-60 4m60 1q-29 5-47 11m95-21q28-12 52-8m-53 13q34-3 59 5m-59 0q29 5 45 13" fill="none" stroke="#fffcf4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="m112 139-7-2m114 4 7-1m-68 39-5-3m28 2 5-3" fill="none" stroke="#d4c6cc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<g class="rose-hat"><path d="M121 70q12-37 52-48 45-12 67 16 18 22 19 52l-16 6q-11-22-23-29-19 20-81 23Z" fill="url(#rose-cranberry)" stroke="#8e4568" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M134 64q28-37 66-30 21 3 32 17m-12 16q9-16 8-26" fill="none" stroke="#f0a2b7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M119 75q-2-9 10-13 13-4 18-3 16-7 24-4 16-5 31-2 14 0 20 9 8 5 5 13-4 9-15 8-17-6-36-2-24 2-42 12-11 3-15-8Z" fill="url(#rose-trim)" stroke="#aa829e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M128 76q28-16 61-13 13-2 25 4m-80 13 6-3m6 9 7-4m42-9 7 2" fill="none" stroke="#fff8f2" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="rose-pom"><ellipse cx="253" cy="95" rx="14" ry="14" fill="url(#rose-trim)"/>
+<path d="M245 92q2-6 8-7m-9 18 7 3" fill="none" stroke="#fff7eb" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g></g></g></g>
+</svg>
