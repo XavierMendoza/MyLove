@@ -74,18 +74,19 @@
 <path d="M58-13q-6 6 0 11t-1 13" fill="none" stroke="url(#frost)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 </g></g></g><g class="dance-inner-arm"><path d="M200 204q23-29 51-26l24 1 8 20q-18 18-57 29-20 5-26-6Z" fill="url(#biscuit)" stroke="#884330" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M200 204q23-29 51-26l24 1 8 20q-18 18-57 29-20 5-26-6Z" fill="url(#dance-crumbs)"/>
-<g class="dance-inner-forearm dance-linked-elbow"><path d="M252 183q24-12 48-3l13 9-9 13q-28 9-54 7Z" fill="url(#biscuit)" stroke="#884330" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="dance-inner-forearm dance-linked-elbow"><circle class="dance-grip-anchor" cx="310" cy="190" r="1" fill="none"/>
+<path d="M252 183q24-12 48-3l13 9-9 13q-28 9-54 7Z" fill="url(#biscuit)" stroke="#884330" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M252 183q24-12 48-3l13 9-9 13q-28 9-54 7Z" fill="url(#dance-crumbs)"/>
 <path d="M282 177q-7 7-1 13t-2 15" fill="none" stroke="#a75342" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M282 177q-7 7-1 13t-2 15" fill="none" stroke="url(#frost)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 </g></g><g class="dance-torso"><path d="M159 173Q197 158 227 185q29 36 34 98 4 39-39 54-62 15-85-14-13-18 1-52l9-53Z" fill="url(#biscuit)" stroke="#884330" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M159 173Q197 158 227 185q29 36 34 98 4 39-39 54-62 15-85-14-13-18 1-52l9-53Z" fill="url(#dance-crumbs)"/>
 <path d="M149 265q-12 43 18 60m63-30q-4 24-26 29" fill="none" stroke="#f7b478" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-<ellipse cx="195" cy="231" rx="8.7" ry="8.7" fill="url(#frost)" stroke="#c77a6e" stroke-width="1.5"/>
-<ellipse cx="192" cy="228" rx="2.4" ry="2" fill="#fff7e9" />
-<ellipse cx="195" cy="263" rx="8.7" ry="8.7" fill="url(#frost)" stroke="#c77a6e" stroke-width="1.5"/>
-<ellipse cx="192" cy="260" rx="2.4" ry="2" fill="#fff7e9" />
-<g class="dance-bow-x"><g class="" transform="translate(195 199) scale(0.68)"><path d="M0-3Q-29-29-32-13-39 13-24 15L0 6q34 20 34-2 5-26-9-23Z" fill="url(#red)" stroke="#884330" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="195" cy="242" rx="8.7" ry="8.7" fill="url(#frost)" stroke="#c77a6e" stroke-width="1.5"/>
+<ellipse cx="192" cy="239" rx="2.4" ry="2" fill="#fff7e9" />
+<ellipse cx="195" cy="273" rx="8.7" ry="8.7" fill="url(#frost)" stroke="#c77a6e" stroke-width="1.5"/>
+<ellipse cx="192" cy="270" rx="2.4" ry="2" fill="#fff7e9" />
+<g class="dance-bow-x"><g class="" transform="translate(195 211) scale(0.74)"><path d="M0-3Q-29-29-32-13-39 13-24 15L0 6q34 20 34-2 5-26-9-23Z" fill="url(#red)" stroke="#884330" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M-28-12q13 1 23 12m11 1q9-7 22-10" fill="none" stroke="#ffb2a5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <ellipse cx="0" cy="0" rx="8.5" ry="9" fill="url(#red)" stroke="#9e4657" stroke-width="1.7"/>
 </g></g></g><g class="dance-head-x"><path d="M123 125Q121 74 161 51 207 30 248 62 278 88 272 139 264 191 205 196 144 202 125 153Z" fill="url(#biscuit)" stroke="#884330" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
@@ -108,8 +109,7 @@
 <path d="M137 97q38-38 96-34" fill="none" stroke="#fff8ec" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="dance-pom"><ellipse cx="125" cy="106" rx="16" ry="16" fill="url(#frost)" stroke="#ad7891" stroke-width="1.7"/>
 <path d="M114 103q1-6 7-9m-4 18 5 4" fill="none" stroke="#fff5eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-</g></g></g><circle class="dance-grip-anchor" cx="310" cy="190" r="1" fill="none"/>
-</g><g class="dance-l"><g class="" transform="translate(405 320)"><g class="dance-leg dance-planted-l"><path d="M-18-12q20-15 37-1 12 18 4 46l-39 4q-12-27-2-49Z" fill="url(#biscuit)" stroke="#884330" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g></g></g></g><g class="dance-l"><g class="" transform="translate(405 320)"><g class="dance-leg dance-planted-l"><path d="M-18-12q20-15 37-1 12 18 4 46l-39 4q-12-27-2-49Z" fill="url(#biscuit)" stroke="#884330" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M-18-12q20-15 37-1 12 18 4 46l-39 4q-12-27-2-49Z" fill="url(#dance-crumbs)"/>
 <g class="dance-foot"><path d="M-18 13q11-8 34 0 15 6 14 21-2 18-25 21-30 1-32-17-1-15 9-25Z" fill="url(#biscuit)" stroke="#884330" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M-18 13q11-8 34 0 15 6 14 21-2 18-25 21-30 1-32-17-1-15 9-25Z" fill="url(#dance-crumbs)"/>
@@ -134,7 +134,8 @@
 <path d="M58-13q-6 6 0 11t-1 13" fill="none" stroke="url(#frost)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 </g></g></g><g class="dance-inner-arm"><path d="M401 215q-26-26-58-30l-12 14q18 24 50 37 19 6 25-5Z" fill="url(#biscuit)" stroke="#884330" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M401 215q-26-26-58-30l-12 14q18 24 50 37 19 6 25-5Z" fill="url(#dance-crumbs)"/>
-<g class="dance-inner-forearm dance-linked-elbow"><path d="M351 186q-17-14-40-12l-12 11 4 15q24 12 45 14Z" fill="url(#biscuit)" stroke="#884330" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="dance-inner-forearm dance-linked-elbow"><circle class="dance-grip-anchor" cx="310" cy="190" r="1" fill="none"/>
+<path d="M351 186q-17-14-40-12l-12 11 4 15q24 12 45 14Z" fill="url(#biscuit)" stroke="#884330" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M351 186q-17-14-40-12l-12 11 4 15q24 12 45 14Z" fill="url(#dance-crumbs)"/>
 <path d="M333 178q-6 7 0 13t-1 14" fill="none" stroke="#a75342" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M333 178q-6 7 0 13t-1 14" fill="none" stroke="url(#frost)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -146,8 +147,8 @@
 <path d="M343 308q12 11 24 3t25 4 26 2 26-3 25-4 25-2l12-5" fill="none" stroke="url(#frost)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M354 294q10 8 20 2t25 6 26-1 26-4 25-5 16-6" fill="none" stroke="#ee9cb4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M365 306q12-20 21-28m89-2q7 11 16 15" fill="none" stroke="#ffca91" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-</g><path d="M425 230c-16 -9.6 -8 -16 0 -6.8c8 -9.2 16 -2.8 0 6.8Z" fill="url(#pink)" stroke="#a45169" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M429 255c-16 -9.6 -8 -16 0 -6.8c8 -9.2 16 -2.8 0 6.8Z" fill="url(#pink)" stroke="#a45169" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g><path d="M425 225c-16 -9.6 -8 -16 0 -6.8c8 -9.2 16 -2.8 0 6.8Z" fill="url(#pink)" stroke="#a45169" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M429 247c-16 -9.6 -8 -16 0 -6.8c8 -9.2 16 -2.8 0 6.8Z" fill="url(#pink)" stroke="#a45169" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g><g class="dance-head-l"><g class="dance-hair"><path d="M359 138q3-54 50-65 50-10 78 26 12 14 14 52 0 25 21 42 15 13 10 27-7 20-36 15-21-4-34-26-74 8-97-29-14-16-6-42Z" fill="url(#biscuit)" stroke="#884330" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M359 138q3-54 50-65 50-10 78 26 12 14 14 52 0 25 21 42 15 13 10 27-7 20-36 15-21-4-34-26-74 8-97-29-14-16-6-42Z" fill="url(#dance-crumbs)"/>
 <path d="M366 151q1-44 37-61 31-11 61 4 18 10 23 30 8 51 25 64 16 13 10 25-11 12-21-1" fill="none" stroke="#a75342" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -176,8 +177,7 @@
 <g class="dance-bow-l"><g class="" transform="translate(467 94) scale(0.9)"><path d="M0-3Q-29-29-32-13-39 13-24 15L0 6q34 20 34-2 5-26-9-23Z" fill="url(#pink)" stroke="#884330" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M-28-12q13 1 23 12m11 1q9-7 22-10" fill="none" stroke="#ffb2a5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <ellipse cx="0" cy="0" rx="8.5" ry="9" fill="url(#pink)" stroke="#9e4657" stroke-width="1.7"/>
-</g></g></g><circle class="dance-grip-anchor" cx="310" cy="190" r="1" fill="none"/>
-</g><g class="dance-joined-hands"><path d="M289 188q0-13 13-17 9-5 18 2 17 3 17 18-1 15-19 17-23 3-29-9-2-5 0-11Z" fill="url(#biscuit)" stroke="#884330" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g></g></g></g><g class="dance-joined-hands"><path d="M289 188q0-13 13-17 9-5 18 2 17 3 17 18-1 15-19 17-23 3-29-9-2-5 0-11Z" fill="url(#biscuit)" stroke="#884330" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M289 188q0-13 13-17 9-5 18 2 17 3 17 18-1 15-19 17-23 3-29-9-2-5 0-11Z" fill="url(#dance-crumbs)"/>
 <path d="M295 185q10-8 21-5m2 13q8-4 13 0" fill="none" stroke="#fbd098" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </g></g>
