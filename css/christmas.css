@@ -76,8 +76,8 @@
 }
 
 .christmas-cta-hat {
-  width: 48px;
-  inset: -40px auto auto 14px;
+  width: 31px;
+  inset: -28px auto auto 22%;
   --christmas-motion-time: 5.6s;
   --christmas-motion-delay: -1.5s;
 }
@@ -180,17 +180,17 @@
 .christmas-welcome {
   position: relative;
   isolation: isolate;
-  display: grid;
-  place-items: center;
-  min-height: clamp(31rem, 74vh, 46rem);
-  padding: clamp(4rem, 10vw, 9rem) 1.25rem;
+  padding-top: clamp(1.8rem, 4vw, 3.7rem);
   text-align: center;
+  background: radial-gradient(ellipse at 50% 70%, #bf96ba50, transparent 72%);
 }
 
 .christmas-welcome-copy {
   position: relative;
   z-index: 1;
   max-width: 72rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
 }
 
 .christmas-welcome-flake {
@@ -218,7 +218,6 @@
 }
 .christmas-world h2 { font-size: clamp(2.4rem, 5.2vw, 5rem); }
 
-.christmas-start,
 .christmas-return {
   display: inline-grid;
   place-items: center;
@@ -232,51 +231,112 @@
   transition: background-color 200ms ease;
 }
 
-.christmas-start { margin-top: 2rem; }
-.christmas-start:hover,
 .christmas-return:hover { background: #30233fa6; }
 
-/* Temporary atmosphere. Full scenery is reserved for later phases. */
-.christmas-winter-sky {
-  position: absolute;
-  z-index: -1;
-  inset: 0;
-  overflow: hidden;
-  pointer-events: none;
-  mask-image: linear-gradient(transparent, #000 16%, #000 81%, transparent 100%);
+.christmas-start {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin: 0 auto;
+  color: var(--christmas-gold) !important;
 }
+.christmas-start:hover { color: var(--christmas-cream) !important; }
 
-.christmas-sky-halo {
-  position: absolute;
-  inset: 0;
-  background:
-    radial-gradient(ellipse at 55% 40%, #a994c33d, transparent 63%),
-    radial-gradient(ellipse at 76% 62%, #b9667c32, transparent 49%);
+.christmas-village {
+  position: relative;
+  isolation: isolate;
+  width: min(100%, 1440px);
+  height: clamp(440px, 46vw, 660px);
+  margin: .35rem auto 0;
 }
-
-.christmas-sky-ridge {
-  position: absolute;
-  inset: auto -12% 0;
-  height: 31%;
-  background: #a994c348;
-  clip-path: polygon(0 48%, 12% 30%, 22% 40%, 37% 13%, 51% 45%, 68% 15%, 83% 41%, 100% 21%, 100% 100%, 0 100%);
-}
-.christmas-sky-ridge--near {
-  height: 21%;
-  background: #b49dcc38;
-  transform: scaleX(-1);
-}
-
-.christmas-sky-star {
+.christmas-village-art,
+.christmas-village-sign {
   position: absolute;
   display: block;
-  width: 13px;
-  aspect-ratio: 1;
-  background: var(--christmas-gold);
-  clip-path: polygon(50% 0, 58% 42%, 100% 50%, 58% 58%, 50% 100%, 42% 58%, 0 50%, 42% 42%);
+  width: var(--christmas-art-width);
+  inset: var(--christmas-art-top, auto) auto var(--christmas-art-bottom, auto) var(--christmas-art-left);
+  pointer-events: none;
+  user-select: none;
 }
-.christmas-sky-star--left { top: 26%; left: 14%; }
-.christmas-sky-star--right { top: 17%; right: 16%; --christmas-motion-delay: -2s; }
+.christmas-village-hills,
+.christmas-village-path {
+  width: 100%;
+  height: 70%;
+  left: 0;
+  bottom: 0;
+  object-fit: fill;
+  mask-image:
+    linear-gradient(to bottom, #000 78%, transparent 100%),
+    linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+  mask-composite: intersect;
+}
+.christmas-village-hills { opacity: .81; }
+.christmas-village-path { height: 54%; }
+.christmas-village-stars-left { --christmas-art-width: 17%; --christmas-art-left: 12%; --christmas-art-top: 8%; }
+.christmas-village-stars-right { --christmas-art-width: 15%; --christmas-art-left: 77%; --christmas-art-top: 12%; }
+.christmas-village-sleigh {
+  --christmas-art-width: 11%;
+  --christmas-art-left: 64%;
+  --christmas-art-top: 0%;
+  animation: christmas-sleigh-drift 11s ease-in-out -3s infinite alternate;
+}
+@keyframes christmas-sleigh-drift {
+  from { transform: translate(-20px, 5px) rotate(-3deg); }
+  to { transform: translate(21px, -6px) rotate(1deg); }
+}
+.christmas-village-pine-far-left { --christmas-art-width: 10%; --christmas-art-left: 1%; --christmas-art-bottom: 49%; }
+.christmas-village-pine-far-right { --christmas-art-width: 10%; --christmas-art-left: 89%; --christmas-art-bottom: 51%; }
+.christmas-village-pine-mid { --christmas-art-width: 8%; --christmas-art-left: 29%; --christmas-art-bottom: 55%; opacity: .75; }
+.christmas-village-pine-mid-right { --christmas-art-width: 7%; --christmas-art-left: 69%; --christmas-art-bottom: 59%; opacity: .7; }
+.christmas-village-cottage-far { --christmas-art-width: 15%; --christmas-art-left: 53%; --christmas-art-bottom: 54%; }
+.christmas-village-cottage-left { --christmas-art-width: 24%; --christmas-art-left: 7%; --christmas-art-bottom: 39%; }
+.christmas-village-cottage-right { --christmas-art-width: 22%; --christmas-art-left: 72%; --christmas-art-bottom: 37%; }
+.christmas-village-tree { --christmas-art-width: 21%; --christmas-art-left: 37%; --christmas-art-bottom: 36%; }
+.christmas-village-garland { --christmas-art-width: 9%; --christmas-art-left: 78%; --christmas-art-bottom: 46%; }
+.christmas-village-gifts-left { --christmas-art-width: 10%; --christmas-art-left: 3%; --christmas-art-bottom: 23%; }
+.christmas-village-gifts-tree { --christmas-art-width: 9%; --christmas-art-left: 49%; --christmas-art-bottom: 33%; }
+.christmas-village-gift-right { --christmas-art-width: 4%; --christmas-art-left: 86%; --christmas-art-bottom: 18%; }
+.christmas-village-lantern-left { --christmas-art-width: 6%; --christmas-art-left: 10%; --christmas-art-bottom: 34%; }
+.christmas-village-lantern-right { --christmas-art-width: 6%; --christmas-art-left: 82%; --christmas-art-bottom: 34%; }
+.christmas-village-santa { --christmas-art-width: 20%; --christmas-art-left: 29%; --christmas-art-bottom: 19%; }
+.christmas-village-elf-wave { --christmas-art-width: 10%; --christmas-art-left: 19%; --christmas-art-bottom: 19%; }
+.christmas-village-elf-gift { --christmas-art-width: 9%; --christmas-art-left: 62%; --christmas-art-bottom: 15%; }
+.christmas-village-elf-peek { --christmas-art-width: 8%; --christmas-art-left: 42%; --christmas-art-bottom: 7%; }
+.christmas-village-reindeer { --christmas-art-width: 15%; --christmas-art-left: 48%; --christmas-art-bottom: 19%; }
+.christmas-village-snowman-classic { --christmas-art-width: 10%; --christmas-art-left: 73%; --christmas-art-bottom: 23%; }
+.christmas-village-snowman-pink { --christmas-art-width: 9%; --christmas-art-left: 82%; --christmas-art-bottom: 12%; }
+.christmas-village-sign { --christmas-art-width: 7%; --christmas-art-left: 13%; --christmas-art-bottom: 11%; }
+.christmas-village-sign img { display: block; width: 100%; }
+.christmas-village-sign span {
+  position: absolute;
+  inset: 30% 7% auto;
+  padding-block: .08em;
+  border-radius: .28em;
+  background: #8b5465;
+  color: var(--christmas-cream);
+  font: italic 600 clamp(.6rem, 1.33vw, 1.2rem)/1.25 'Cormorant Garamond', Georgia, serif;
+}
+
+.christmas-cta-santa { width: 50px; inset: -43px auto auto 7px; }
+.christmas-cta-elf { width: 37px; inset: -40px 49px auto auto; }
+
+@media (max-width: 768px) {
+  .christmas-village { height: clamp(350px, 65vw, 490px); }
+  .christmas-village-tree { --christmas-art-width: 29%; --christmas-art-left: 36%; }
+  .christmas-village-cottage-left { --christmas-art-width: 31%; --christmas-art-left: 3%; }
+  .christmas-village-cottage-right { --christmas-art-width: 29%; --christmas-art-left: 70%; }
+  .christmas-village-cottage-far { --christmas-art-width: 20%; --christmas-art-left: 54%; }
+  .christmas-village-sleigh { --christmas-art-width: 16%; --christmas-art-top: 6%; }
+  .christmas-village-santa { --christmas-art-width: 26%; --christmas-art-left: 25%; --christmas-art-bottom: 22%; }
+  .christmas-village-reindeer { --christmas-art-width: 20%; --christmas-art-left: 51%; --christmas-art-bottom: 21%; }
+  .christmas-village-elf-wave { --christmas-art-width: 15%; --christmas-art-left: 12%; --christmas-art-bottom: 21%; }
+  .christmas-village-elf-gift { --christmas-art-width: 13%; --christmas-art-left: 66%; --christmas-art-bottom: 11%; }
+  .christmas-village-elf-peek { --christmas-art-width: 13%; --christmas-art-left: 43%; --christmas-art-bottom: 7%; }
+  .christmas-village-snowman-classic { --christmas-art-width: 13%; --christmas-art-left: 76%; --christmas-art-bottom: 24%; }
+  .christmas-village-snowman-pink { --christmas-art-width: 12%; --christmas-art-left: 87%; --christmas-art-bottom: 14%; }
+  .christmas-village-sign { --christmas-art-width: 10%; --christmas-art-left: 9%; --christmas-art-bottom: 8%; }
+}
 
 .christmas-chapter {
   display: grid;
@@ -402,7 +462,9 @@
 
 @media (max-width: 768px) {
   .christmas-invitation-link { font-size: .8125rem; }
-  .christmas-cta-hat { width: 42px; inset-block-start: -34px; }
+  .christmas-cta-hat { width: 28px; inset-block-start: -27px; }
+  .christmas-cta-santa { width: 42px; inset-block-start: -37px; }
+  .christmas-cta-elf { width: 32px; inset-block-start: -34px; }
   .christmas-cta-present { width: 34px; inset-block-start: -33px; }
   .christmas-cta-cane { width: 37px; inset-block-end: -23px; }
 }

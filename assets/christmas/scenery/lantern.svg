@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 82 135">
+<defs><radialGradient id="pink" cx="32%" cy="23%" r="83%"><stop stop-color="#ffd4de"/><stop offset=".57" stop-color="#e992b2"/><stop offset="1" stop-color="#a95683"/></radialGradient><radialGradient id="snow" cx="32%" cy="23%" r="83%"><stop stop-color="#fff9ea"/><stop offset=".57" stop-color="#f2deee"/><stop offset="1" stop-color="#b8a1ca"/></radialGradient><radialGradient id="gold" cx="32%" cy="23%" r="83%"><stop stop-color="#fff1bb"/><stop offset=".57" stop-color="#efbc74"/><stop offset="1" stop-color="#b77458"/></radialGradient><radialGradient id="dark" cx="32%" cy="23%" r="83%"><stop stop-color="#745064"/><stop offset=".57" stop-color="#473345"/><stop offset="1" stop-color="#30243c"/></radialGradient><radialGradient id="light" cx="32%" cy="23%" r="83%"><stop stop-color="#fff9d7"/><stop offset=".57" stop-color="#ffe19a"/><stop offset="1" stop-color="#f2aa70"/></radialGradient></defs>
+<style>
+.flame { transform-box: fill-box; transform-origin: center; animation: flame 4.3s ease-in-out 0s infinite; }
+@keyframes flame { 24%,71% { opacity: .83; } 42%,90% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<ellipse cx="41" cy="61" rx="35" ry="42" fill="#ffe1a0" opacity=".19"/>
+<path d="M37 77h8v51h-8Z" fill="url(#dark)" stroke="#805168" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="41" cy="128" rx="15" ry="4" fill="url(#snow)" />
+<g class="flame"><path d="M22 37h38l-8 40H29Z" fill="url(#light)" stroke="#805168" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="41" cy="55" rx="8" ry="15" fill="#fff6cb" />
+</g><path d="M24 38l6 36m28-36-7 36M41 38v36M28 76h25M18 36h45L46 22H34Z" fill="url(#dark)" stroke="#805168" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 34q12-16 22-15 11 1 19 14-11 4-18 0-10 5-23 1Z" fill="url(#snow)" stroke="#805168" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="41" cy="17" rx="5" ry="4" fill="url(#gold)" />
+<g class="" transform="translate(43 80) scale(0.48)"><path d="M0 0Q-23-16-21 0t21 3Q21 12 22 0T0 0Z" fill="url(#pink)" stroke="#805168" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="m-2 2-11 13 10-3 2 7 5-15 9 13 1-7 9 3L4 1" fill="url(#pink)" stroke="#805168" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="1" cy="1" rx="4.7" ry="4.2" fill="url(#pink)" />
+</g>
+</svg>

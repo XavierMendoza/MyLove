@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" viewBox="0 0 1400 382">
+<defs><radialGradient id="snow" cx="32%" cy="23%" r="83%"><stop stop-color="#fff9ea"/><stop offset=".57" stop-color="#f2deee"/><stop offset="1" stop-color="#b8a1ca"/></radialGradient></defs>
+<path d="M751 14c-133 57-210 53-226 95-19 55 231 56 163 110C627 270 432 264 317 382H861c-35-35 100-94 101-143 2-82-303-115-295-146 5-27 79-45 114-79Z" fill="url(#snow)"/>
+<path d="M765 23c-106 56-196 58-159 92 55 44 277 64 246 120-25 46-165 59-224 135" fill="none" stroke="#fff3e7" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M685 179l26 6m29 71 33-8m-130 48 36-11m-142 47 32-16" fill="none" stroke="#ead0de" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
