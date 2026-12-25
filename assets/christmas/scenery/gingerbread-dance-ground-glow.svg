@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 140">
+<defs><radialGradient id="dance-ground"><stop stop-color="#ffdb9f" stop-opacity=".63"/><stop offset=".44" stop-color="#eaa8d6" stop-opacity=".41"/><stop offset="1" stop-color="#d3a6dd" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="300" cy="69" rx="299" ry="65" fill="url(#dance-ground)" />
+<ellipse cx="175" cy="70" rx="115" ry="11" fill="#584269" opacity=".22"/>
+<ellipse cx="419" cy="76" rx="98" ry="10" fill="#584269" opacity=".22"/>
+</svg>
