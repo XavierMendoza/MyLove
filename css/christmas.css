@@ -1,0 +1,422 @@
+/* Christmas route and homepage invitation are scoped to their own roots. */
+.christmas-world,
+.christmas-invitation-section {
+  --christmas-midnight: #30233f;
+  --christmas-winter: #65577f;
+  --christmas-twilight: #a994c3;
+  --christmas-pink: #f2bfd0;
+  --christmas-cranberry: #b9667c;
+  --christmas-evergreen: #789589;
+  --christmas-cream: #fff1df;
+  --christmas-gold: #ffe1a0;
+}
+
+/* Homepage invitation */
+.christmas-invitation-section {
+  display: grid;
+  justify-items: center;
+  padding: 42px 30px clamp(49px, 6vw, 68px);
+}
+
+.christmas-invitation {
+  position: relative;
+  isolation: isolate;
+  width: min(100%, 430px);
+}
+
+.christmas-invitation-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  column-gap: .28em;
+  row-gap: 0;
+  min-height: 60px;
+  padding: 12px 32px;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  background:
+    linear-gradient(#fceaf0, #fceaf0) padding-box,
+    linear-gradient(115deg, var(--christmas-twilight), var(--christmas-cranberry), var(--christmas-gold)) border-box;
+  box-shadow: 0 0 16px #fff1dfaf, 0 6px 18px #80527024;
+  color: #633b54;
+  font: 500 .9rem/1.5 Inter, sans-serif;
+  text-decoration: none;
+  text-align: center;
+  transition: box-shadow 220ms ease, transform 220ms ease;
+}
+
+.christmas-invitation-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 24px #fff1dfee, 0 8px 22px #80527030;
+}
+
+.christmas-invitation-link:focus-visible {
+  outline: 3px solid #79528d;
+  outline-offset: 4px;
+}
+
+.christmas-invitation-art,
+.christmas-cta-heart {
+  pointer-events: none;
+  user-select: none;
+}
+
+.christmas-invitation-art img,
+.christmas-cta-heart {
+  position: absolute;
+  height: auto;
+}
+
+.christmas-cta-cane {
+  width: 43px;
+  inset: auto auto -26px 10px;
+  --christmas-motion-time: 5.8s;
+  --christmas-motion-delay: -1s;
+}
+
+.christmas-cta-hat {
+  width: 48px;
+  inset: -40px auto auto 14px;
+  --christmas-motion-time: 5.6s;
+  --christmas-motion-delay: -1.5s;
+}
+
+.christmas-cta-present {
+  width: 39px;
+  inset: -37px 11px auto auto;
+  --christmas-motion-time: 5.1s;
+  --christmas-motion-delay: -2.7s;
+}
+
+.christmas-cta-flake {
+  width: 19px;
+  inset: -25px 26% auto auto;
+  --christmas-motion-time: 4.4s;
+  --christmas-motion-delay: -.8s;
+}
+
+.christmas-cta-heart {
+  width: 17px;
+  inset: auto 17px auto auto;
+  --christmas-motion-time: 6.2s;
+  --christmas-motion-delay: -2s;
+}
+
+/* One continuous sky, warming from plum to dusty rose. */
+.christmas-world {
+  margin: 0;
+  min-height: 100vh;
+  isolation: isolate;
+  color: var(--christmas-cream);
+  background: linear-gradient(
+    to bottom,
+    var(--christmas-midnight),
+    #463951 24%,
+    var(--christmas-winter) 48%,
+    #6e4e68 73%,
+    #885866 100%
+  );
+  font: 400 1rem/1.65 Inter, sans-serif;
+}
+
+.christmas-world *,
+.christmas-world *::before,
+.christmas-world *::after { box-sizing: border-box; }
+
+.christmas-world :focus-visible {
+  outline: 3px solid var(--christmas-gold);
+  outline-offset: 5px;
+}
+
+.christmas-world a {
+  color: inherit;
+  text-underline-offset: .24em;
+}
+
+.christmas-skip {
+  position: fixed;
+  z-index: 3;
+  top: 1rem;
+  left: 1rem;
+  padding: .6rem 1rem;
+  background: var(--christmas-cream);
+  color: var(--christmas-midnight) !important;
+  border-radius: 999px;
+  transform: translateY(-200%);
+}
+
+.christmas-skip:focus { transform: none; }
+
+.christmas-topbar {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .5rem 1.5rem;
+  width: min(calc(100% - 2.5rem), 75rem);
+  margin-inline: auto;
+  padding-block: .875rem;
+  border-bottom: 1px solid #fff1df29;
+}
+
+.christmas-brand,
+.christmas-shortcut {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.christmas-brand {
+  font: italic 500 1.8rem/1 'Cormorant Garamond', Georgia, serif;
+  text-decoration: none;
+}
+.christmas-shortcut { font-size: .875rem; }
+
+.christmas-story { position: relative; }
+
+.christmas-welcome {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  min-height: clamp(31rem, 74vh, 46rem);
+  padding: clamp(4rem, 10vw, 9rem) 1.25rem;
+  text-align: center;
+}
+
+.christmas-welcome-copy {
+  position: relative;
+  z-index: 1;
+  max-width: 72rem;
+}
+
+.christmas-welcome-flake {
+  display: block;
+  margin: 0 auto 1.2rem;
+  filter: brightness(1.7);
+}
+
+.christmas-world h1,
+.christmas-world h2 {
+  margin: 0;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 500;
+  line-height: 1.06;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+
+.christmas-world h1 { font-size: clamp(2.55rem, 5.5vw, 5.7rem); }
+.christmas-world h1 em {
+  display: inline-block;
+  color: var(--christmas-pink);
+  font-weight: 400;
+  text-wrap: balance;
+}
+.christmas-world h2 { font-size: clamp(2.4rem, 5.2vw, 5rem); }
+
+.christmas-start,
+.christmas-return {
+  display: inline-grid;
+  place-items: center;
+  min-height: 44px;
+  padding: .7rem 1.25rem;
+  border: 1px solid #fff1df7a;
+  border-radius: 999px;
+  background: #30233f53;
+  font-size: .875rem;
+  text-decoration: none;
+  transition: background-color 200ms ease;
+}
+
+.christmas-start { margin-top: 2rem; }
+.christmas-start:hover,
+.christmas-return:hover { background: #30233fa6; }
+
+/* Temporary atmosphere. Full scenery is reserved for later phases. */
+.christmas-winter-sky {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  mask-image: linear-gradient(transparent, #000 16%, #000 81%, transparent 100%);
+}
+
+.christmas-sky-halo {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 55% 40%, #a994c33d, transparent 63%),
+    radial-gradient(ellipse at 76% 62%, #b9667c32, transparent 49%);
+}
+
+.christmas-sky-ridge {
+  position: absolute;
+  inset: auto -12% 0;
+  height: 31%;
+  background: #a994c348;
+  clip-path: polygon(0 48%, 12% 30%, 22% 40%, 37% 13%, 51% 45%, 68% 15%, 83% 41%, 100% 21%, 100% 100%, 0 100%);
+}
+.christmas-sky-ridge--near {
+  height: 21%;
+  background: #b49dcc38;
+  transform: scaleX(-1);
+}
+
+.christmas-sky-star {
+  position: absolute;
+  display: block;
+  width: 13px;
+  aspect-ratio: 1;
+  background: var(--christmas-gold);
+  clip-path: polygon(50% 0, 58% 42%, 100% 50%, 58% 58%, 50% 100%, 42% 58%, 0 50%, 42% 42%);
+}
+.christmas-sky-star--left { top: 26%; left: 14%; }
+.christmas-sky-star--right { top: 17%; right: 16%; --christmas-motion-delay: -2s; }
+
+.christmas-chapter {
+  display: grid;
+  align-items: center;
+  min-height: clamp(18rem, 37vw, 29rem);
+  padding: clamp(3.5rem, 8vw, 7rem) 1.25rem;
+  scroll-margin-top: 1.5rem;
+  text-align: center;
+}
+
+.christmas-chapter-inner {
+  width: min(100%, 67rem);
+  margin-inline: auto;
+}
+
+.christmas-chapter:nth-of-type(2n + 1) h2 { color: var(--christmas-cream); }
+.christmas-chapter:nth-of-type(2n) h2 { color: var(--christmas-pink); }
+
+.christmas-finale {
+  background: radial-gradient(ellipse at 50% 65%, #ffe1a034, transparent 60%);
+}
+
+.christmas-footer {
+  position: relative;
+  padding: 0 1.25rem 4rem;
+  text-align: center;
+}
+
+/* Three depths with five flakes each. Negative delays fill the viewport on load. */
+.christmas-snowfall,
+.christmas-snow-layer { position: fixed; inset: 0; pointer-events: none; }
+
+.christmas-snowfall {
+  z-index: -1;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 6%, #a994c352, transparent 65%);
+}
+
+.christmas-snow-layer--far {
+  --christmas-flake-size: 2px;
+  --christmas-flake-opacity: .45;
+  --christmas-motion-time: 23s;
+  --christmas-flake-drift: 35px;
+  --christmas-snow-offset: 0s;
+}
+.christmas-snow-layer--middle {
+  --christmas-flake-size: 4px;
+  --christmas-flake-opacity: .55;
+  --christmas-motion-time: 17s;
+  --christmas-flake-drift: -27px;
+  --christmas-snow-offset: -1.5s;
+}
+.christmas-snow-layer--near {
+  --christmas-flake-size: 6px;
+  --christmas-flake-opacity: .39;
+  --christmas-motion-time: 12s;
+  --christmas-flake-drift: 48px;
+  --christmas-snow-offset: -3s;
+}
+
+.christmas-snowflake {
+  position: absolute;
+  top: var(--christmas-flake-top);
+  left: var(--christmas-flake-left);
+  width: var(--christmas-flake-size);
+  aspect-ratio: 1;
+  opacity: var(--christmas-flake-opacity);
+  border-radius: 50%;
+  background: var(--christmas-cream);
+  --christmas-motion-delay: calc(var(--christmas-flake-delay) + var(--christmas-snow-offset));
+}
+
+.christmas-snowflake:nth-child(1) { --christmas-flake-left: 7%;  --christmas-flake-top: 23%; --christmas-flake-delay: -2s; }
+.christmas-snowflake:nth-child(2) { --christmas-flake-left: 23%; --christmas-flake-top: 62%; --christmas-flake-delay: -7s; }
+.christmas-snowflake:nth-child(3) { --christmas-flake-left: 47%; --christmas-flake-top: 43%; --christmas-flake-delay: -4s; }
+.christmas-snowflake:nth-child(4) { --christmas-flake-left: 67%; --christmas-flake-top: 13%; --christmas-flake-delay: -9s; }
+.christmas-snowflake:nth-child(5) { --christmas-flake-left: 87%; --christmas-flake-top: 77%; --christmas-flake-delay: -1s; }
+.christmas-snow-layer--middle .christmas-snowflake { margin-left: 6%; }
+.christmas-snow-layer--near .christmas-snowflake { margin-left: -4%; }
+
+/* Utilities accept per-element duration and delay. Apply one to each moving layer. */
+.christmas-motion-float    { animation: christmas-float var(--christmas-motion-time, 5s) ease-in-out var(--christmas-motion-delay, 0s) infinite; }
+.christmas-motion-sway     { animation: christmas-sway var(--christmas-motion-time, 6s) ease-in-out var(--christmas-motion-delay, 0s) infinite; }
+.christmas-motion-bounce   { animation: christmas-bounce var(--christmas-motion-time, 5s) ease-in-out var(--christmas-motion-delay, 0s) infinite; }
+.christmas-motion-twinkle  { animation: christmas-twinkle var(--christmas-motion-time, 4s) ease-in-out var(--christmas-motion-delay, 0s) infinite; }
+.christmas-motion-glow     { animation: christmas-glow var(--christmas-motion-time, 7s) ease-in-out var(--christmas-motion-delay, 0s) infinite; }
+.christmas-motion-snowfall { animation: christmas-snowfall var(--christmas-motion-time, 18s) linear var(--christmas-motion-delay, 0s) infinite; }
+.christmas-motion-drift    { animation: christmas-drift var(--christmas-motion-time, 8s) ease-in-out var(--christmas-motion-delay, 0s) infinite; }
+.christmas-motion-dance    { animation: christmas-dance var(--christmas-motion-time, 3.6s) ease-in-out var(--christmas-motion-delay, 0s) infinite; }
+
+@keyframes christmas-float {
+  50% { transform: translateY(-5px); }
+}
+@keyframes christmas-sway {
+  0%, 100% { transform: rotate(-4deg); }
+  50% { transform: rotate(4deg); }
+}
+@keyframes christmas-bounce {
+  0%, 24%, 100% { transform: translateY(0); }
+  12% { transform: translateY(-5px); }
+}
+@keyframes christmas-twinkle {
+  0%, 100% { opacity: .66; transform: scale(.93); }
+  50% { opacity: 1; transform: scale(1.06); }
+}
+@keyframes christmas-glow {
+  0%, 100% { opacity: .69; }
+  50% { opacity: 1; }
+}
+@keyframes christmas-snowfall {
+  from { transform: translate3d(0, -12vh, 0); opacity: 0; }
+  18%, 78% { opacity: var(--christmas-flake-opacity, .5); }
+  to { transform: translate3d(var(--christmas-flake-drift, 25px), 100vh, 0); opacity: 0; }
+}
+@keyframes christmas-drift {
+  50% { transform: translate3d(-3px, -4px, 0) rotate(-8deg); }
+}
+@keyframes christmas-dance {
+  0%, 100% { transform: translateX(-3px) rotate(-4deg); }
+  25%, 75% { transform: translateY(-4px); }
+  50% { transform: translateX(3px) rotate(4deg); }
+}
+
+@media (max-width: 768px) {
+  .christmas-invitation-link { font-size: .8125rem; }
+  .christmas-cta-hat { width: 42px; inset-block-start: -34px; }
+  .christmas-cta-present { width: 34px; inset-block-start: -33px; }
+  .christmas-cta-cane { width: 37px; inset-block-end: -23px; }
+}
+
+@media (max-width: 420px) {
+  .christmas-invitation-link span { white-space: nowrap; }
+  .christmas-cta-heart { width: 14px; right: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .christmas-world *,
+  .christmas-invitation-section * {
+    animation: none;
+    transition: none;
+  }
+  .christmas-invitation-link:hover { transform: none; }
+}
