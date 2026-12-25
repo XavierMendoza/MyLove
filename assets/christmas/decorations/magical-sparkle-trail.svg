@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 47">
+<defs><radialGradient id="gold" cx="32%" cy="23%" r="83%"><stop stop-color="#fff1bb"/><stop offset=".57" stop-color="#efbc74"/><stop offset="1" stop-color="#b77458"/></radialGradient></defs>
+<style>
+.light { transform-box: fill-box; transform-origin: center; animation: light 4.7s ease-in-out 0s infinite; }
+.l1{animation-duration:6.2s;animation-delay:-1.7s}.l2{animation-duration:5.3s;animation-delay:-3.8s}.l3{animation-duration:7.4s;animation-delay:-2.4s}
+@keyframes light{0%,100%{opacity:.88}44%{opacity:.42}63%{opacity:1}}
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<g class="light l0"><path d="M13 30q1 2 3 3q-2 1 -3 3q-1 -2 -3 -3q2 -1 3 -3Z" fill="url(#gold)"/>
+<ellipse cx="5" cy="40" rx="1.1" ry="1.1" fill="#ffe2a5" />
+</g><g class="light l1"><path d="M26 25q1 3 4 4q-3 1 -4 4q-1 -3 -4 -4q3 -1 4 -4Z" fill="url(#gold)"/>
+<ellipse cx="18" cy="36" rx="1.1" ry="1.1" fill="#ffe2a5" />
+</g><g class="light l2"><path d="M40 30q1 2 3 3q-2 1 -3 3q-1 -2 -3 -3q2 -1 3 -3Z" fill="url(#gold)"/>
+<ellipse cx="32" cy="40" rx="1.1" ry="1.1" fill="#ffe2a5" />
+</g><g class="light l3"><path d="M54 18q1 4 5 5q-4 1 -5 5q-1 -4 -5 -5q4 -1 5 -5Z" fill="url(#gold)"/>
+<ellipse cx="46" cy="30" rx="1.1" ry="1.1" fill="#ffe2a5" />
+</g><g class="light l0"><path d="M67 16q1 4 5 5q-4 1 -5 5q-1 -4 -5 -5q4 -1 5 -5Z" fill="url(#gold)"/>
+<ellipse cx="59" cy="28" rx="1.1" ry="1.1" fill="#ffe2a5" />
+</g><g class="light l1"><path d="M83 13q1 6 7 7q-6 1 -7 7q-1 -6 -7 -7q6 -1 7 -7Z" fill="url(#gold)"/>
+<ellipse cx="75" cy="27" rx="1.1" ry="1.1" fill="#ffe2a5" />
+</g><g class="light l2"><path d="M101 7q1 5 6 6q-5 1 -6 6q-1 -5 -6 -6q5 -1 6 -6Z" fill="url(#gold)"/>
+<ellipse cx="93" cy="20" rx="1.1" ry="1.1" fill="#ffe2a5" />
+</g><g class="light l3"><path d="M120 8q1 6 7 7q-6 1 -7 7q-1 -6 -7 -7q6 -1 7 -7Z" fill="url(#gold)"/>
+<ellipse cx="112" cy="22" rx="1.1" ry="1.1" fill="#ffe2a5" />
+</g>
+</svg>

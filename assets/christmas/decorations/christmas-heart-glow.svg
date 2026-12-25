@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 86 79">
+<defs><radialGradient id="pink" cx="32%" cy="23%" r="83%"><stop stop-color="#ffd4de"/><stop offset=".57" stop-color="#e992b2"/><stop offset="1" stop-color="#a95683"/></radialGradient><radialGradient id="gold" cx="32%" cy="23%" r="83%"><stop stop-color="#fff1bb"/><stop offset=".57" stop-color="#efbc74"/><stop offset="1" stop-color="#b77458"/></radialGradient><radialGradient id="pink-aura"><stop stop-color="#ed9cc4" stop-opacity=".59"/><stop offset="1" stop-color="#ed9cc4" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="43" cy="40" rx="38" ry="37" fill="url(#pink-aura)" />
+<path d="M43 62 23 42C10 27 31 20 43 33 55 20 77 28 63 43Z" fill="url(#pink)" stroke="#efa8c4" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M25 36q2-7 9-4m13 25 12-13" fill="none" stroke="#ffe1dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M72 12q1 6 7 7q-6 1 -7 7q-1 -6 -7 -7q6 -1 7 -7Z" fill="url(#gold)"/>
+<path d="M11 43q1 4 5 5q-4 1 -5 5q-1 -4 -5 -5q4 -1 5 -5Z" fill="url(#gold)"/>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 94">
+<defs><radialGradient id="red" cx="32%" cy="23%" r="83%"><stop stop-color="#ee9a9f"/><stop offset=".57" stop-color="#bc546f"/><stop offset="1" stop-color="#793954"/></radialGradient><radialGradient id="pink" cx="32%" cy="23%" r="83%"><stop stop-color="#ffd4de"/><stop offset=".57" stop-color="#e992b2"/><stop offset="1" stop-color="#a95683"/></radialGradient><radialGradient id="snow" cx="32%" cy="23%" r="83%"><stop stop-color="#fff9ea"/><stop offset=".57" stop-color="#f2deee"/><stop offset="1" stop-color="#b8a1ca"/></radialGradient><radialGradient id="green" cx="32%" cy="23%" r="83%"><stop stop-color="#adbf9e"/><stop offset=".57" stop-color="#718c78"/><stop offset="1" stop-color="#3e5e58"/></radialGradient><radialGradient id="gold" cx="32%" cy="23%" r="83%"><stop stop-color="#fff1bb"/><stop offset=".57" stop-color="#efbc74"/><stop offset="1" stop-color="#b77458"/></radialGradient><radialGradient id="violet" cx="32%" cy="23%" r="83%"><stop stop-color="#c2afd3"/><stop offset=".57" stop-color="#9079a8"/><stop offset="1" stop-color="#594567"/></radialGradient></defs>
+<style>
+.bounce { transform-box: fill-box; transform-origin: center bottom; animation: bounce 6.2s ease-in-out -2s infinite; }
+.glint { transform-box: fill-box; transform-origin: center; animation: glint 4.3s ease-in-out 0s infinite; }
+@keyframes bounce{28%{transform:translateY(-3px)}}@keyframes glint{0%,35%,100%{opacity:.1}55%{opacity:1}}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<ellipse cx="85" cy="80" rx="82" ry="13" fill="url(#snow)" />
+<g class="" transform="translate(32 69) scale(1)"><g class=""><path d="M-21 0q-3-13 5-26 7-12 17-12 19 2 23 37-17 11-45 1Z" fill="url(#violet)" stroke="#805168" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-16-23q14-19 26-7 6 5 8 11-10 4-14-1-8 5-11-2-5 3-9-1Z" fill="url(#snow)"/>
+<ellipse cx="-13" cy="-8" rx="1.4" ry="1.2" fill="#fff0d6" opacity=".68"/>
+<ellipse cx="-3" cy="-13" rx="1.4" ry="1.2" fill="#fff0d6" opacity=".68"/>
+<ellipse cx="8" cy="-9" rx="1.4" ry="1.2" fill="#fff0d6" opacity=".68"/>
+<ellipse cx="14" cy="-4" rx="1.4" ry="1.2" fill="#fff0d6" opacity=".68"/>
+<ellipse cx="-6" cy="-3" rx="1.4" ry="1.2" fill="#fff0d6" opacity=".68"/>
+<ellipse cx="4" cy="-4" rx="1.4" ry="1.2" fill="#fff0d6" opacity=".68"/>
+<g class="glint"><path d="M8 -31q1 4 5 5q-4 1 -5 5q-1 -4 -5 -5q4 -1 5 -5Z" fill="url(#gold)"/>
+</g></g></g><g class="" transform="translate(68 66) scale(1.27)"><g class="bounce"><path d="M-21 0q-3-13 5-26 7-12 17-12 19 2 23 37-17 11-45 1Z" fill="url(#pink)" stroke="#805168" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-16-23q14-19 26-7 6 5 8 11-10 4-14-1-8 5-11-2-5 3-9-1Z" fill="url(#snow)"/>
+<ellipse cx="-13" cy="-8" rx="1.4" ry="1.2" fill="#fff0d6" opacity=".68"/>
+<ellipse cx="-3" cy="-13" rx="1.4" ry="1.2" fill="#fff0d6" opacity=".68"/>
+<ellipse cx="8" cy="-9" rx="1.4" ry="1.2" fill="#fff0d6" opacity=".68"/>
+<ellipse cx="14" cy="-4" rx="1.4" ry="1.2" fill="#fff0d6" opacity=".68"/>
+<ellipse cx="-6" cy="-3" rx="1.4" ry="1.2" fill="#fff0d6" opacity=".68"/>
+<ellipse cx="4" cy="-4" rx="1.4" ry="1.2" fill="#fff0d6" opacity=".68"/>
+<g class="glint"><path d="M8 -31q1 4 5 5q-4 1 -5 5q-1 -4 -5 -5q4 -1 5 -5Z" fill="url(#gold)"/>
+</g></g></g><g class="" transform="translate(111 67) scale(1.13)"><g class=""><path d="M-21 0q-3-13 5-26 7-12 17-12 19 2 23 37-17 11-45 1Z" fill="url(#green)" stroke="#805168" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-16-23q14-19 26-7 6 5 8 11-10 4-14-1-8 5-11-2-5 3-9-1Z" fill="url(#snow)"/>
+<ellipse cx="-13" cy="-8" rx="1.4" ry="1.2" fill="#fff0d6" opacity=".68"/>
+<ellipse cx="-3" cy="-13" rx="1.4" ry="1.2" fill="#fff0d6" opacity=".68"/>
+<ellipse cx="8" cy="-9" rx="1.4" ry="1.2" fill="#fff0d6" opacity=".68"/>
+<ellipse cx="14" cy="-4" rx="1.4" ry="1.2" fill="#fff0d6" opacity=".68"/>
+<ellipse cx="-6" cy="-3" rx="1.4" ry="1.2" fill="#fff0d6" opacity=".68"/>
+<ellipse cx="4" cy="-4" rx="1.4" ry="1.2" fill="#fff0d6" opacity=".68"/>
+<g class="glint"><path d="M8 -31q1 4 5 5q-4 1 -5 5q-1 -4 -5 -5q4 -1 5 -5Z" fill="url(#gold)"/>
+</g></g></g><g class="" transform="translate(144 72) scale(0.79)"><g class="bounce"><path d="M-21 0q-3-13 5-26 7-12 17-12 19 2 23 37-17 11-45 1Z" fill="url(#red)" stroke="#805168" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-16-23q14-19 26-7 6 5 8 11-10 4-14-1-8 5-11-2-5 3-9-1Z" fill="url(#snow)"/>
+<ellipse cx="-13" cy="-8" rx="1.4" ry="1.2" fill="#fff0d6" opacity=".68"/>
+<ellipse cx="-3" cy="-13" rx="1.4" ry="1.2" fill="#fff0d6" opacity=".68"/>
+<ellipse cx="8" cy="-9" rx="1.4" ry="1.2" fill="#fff0d6" opacity=".68"/>
+<ellipse cx="14" cy="-4" rx="1.4" ry="1.2" fill="#fff0d6" opacity=".68"/>
+<ellipse cx="-6" cy="-3" rx="1.4" ry="1.2" fill="#fff0d6" opacity=".68"/>
+<ellipse cx="4" cy="-4" rx="1.4" ry="1.2" fill="#fff0d6" opacity=".68"/>
+<g class="glint"><path d="M8 -31q1 4 5 5q-4 1 -5 5q-1 -4 -5 -5q4 -1 5 -5Z" fill="url(#gold)"/>
+</g></g></g>
+</svg>

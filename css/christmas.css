@@ -482,3 +482,172 @@
   }
   .christmas-invitation-link:hover { transform: none; }
 }
+
+/* Enchanted Candy Cane Forest */
+.christmas-forest {
+  position: relative;
+  isolation: isolate;
+  padding-top: clamp(2rem, 5vw, 4.5rem);
+  scroll-margin-top: 1rem;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 50% 58%, #d48bb873, transparent 64%),
+    radial-gradient(ellipse at 48% 28%, #8768ac9e, transparent 69%),
+    linear-gradient(transparent, #3d285c 18%, #634482 62%, transparent);
+}
+
+.christmas-forest-heading {
+  position: relative;
+  z-index: 2;
+  width: min(calc(100% - 2rem), 62rem);
+  margin-inline: auto;
+}
+
+.christmas-forest-heading h2 {
+  font-size: clamp(2.2rem, 5.1vw, 5.2rem);
+  color: var(--christmas-cream);
+  text-shadow: 0 2px 18px #34204e;
+}
+.christmas-forest-heading em {
+  display: inline-block;
+  color: var(--christmas-pink);
+  font-weight: 400;
+  text-wrap: balance;
+}
+.christmas-forest-title-art { pointer-events: none; }
+.christmas-forest-mini {
+  position: absolute;
+  width: clamp(33px, 5.4vw, 74px);
+  top: .1rem;
+  left: -5%;
+}
+.christmas-forest-mini:nth-child(2) {
+  left: auto;
+  right: -5%;
+  --christmas-motion-delay: -2.8s;
+}
+.christmas-forest-mini img:first-child { display: block; width: 100%; }
+.christmas-forest-mini:nth-child(2) img:first-child { transform: scaleX(-1); }
+.christmas-forest-mini img:last-child {
+  position: absolute;
+  width: 64%;
+  left: 21%;
+  top: 45%;
+}
+.christmas-forest-title-stars {
+  position: absolute;
+  width: 14%;
+  top: -1.7rem;
+  left: 43%;
+}
+.christmas-forest-flourish {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: -.3rem auto -1.05rem;
+  color: var(--christmas-pink);
+}
+.christmas-forest-flourish::before,
+.christmas-forest-flourish::after {
+  content: '';
+  width: clamp(2rem, 8vw, 7rem);
+  height: .5rem;
+  border: solid currentColor;
+  border-width: 1px 0 0;
+  border-radius: 50%;
+  transform: rotate(5deg);
+}
+.christmas-forest-flourish::after { transform: rotate(-5deg); }
+.christmas-forest-flourish img { width: clamp(45px, 6vw, 75px); }
+
+.christmas-forest-stage {
+  position: relative;
+  width: min(100%, 1500px);
+  height: clamp(575px, 60vw, 860px);
+  margin: -3.7rem auto 0;
+  overflow: clip;
+  mask-image:
+    linear-gradient(#000 83%, transparent 100%),
+    linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+  mask-composite: intersect;
+}
+.christmas-forest-art {
+  position: absolute;
+  display: block;
+  left: var(--x);
+  top: var(--y);
+  width: var(--w);
+  pointer-events: none;
+  user-select: none;
+}
+.christmas-forest-art--hills,
+.christmas-forest-art--path { height: 68%; object-fit: fill; }
+.christmas-forest-art--path { height: 58%; }
+.christmas-forest-art--cane-right { transform: scaleX(-1); }
+.christmas-forest-art--heart { --christmas-motion-time: 6.6s; }
+.christmas-forest-art--heart:nth-of-type(even) { --christmas-motion-delay: -2.6s; }
+.christmas-forest-art--stardust { opacity: .75; }
+.christmas-forest-sign {
+  position: absolute;
+  left: 77%;
+  top: 68%;
+  width: 10%;
+  pointer-events: none;
+}
+.christmas-forest-sign img { display: block; width: 100%; }
+.christmas-forest-sign span {
+  position: absolute;
+  inset: 24% 5% auto;
+  font: italic 600 clamp(.65rem, 1.65vw, 1.45rem)/.95 'Cormorant Garamond', Georgia, serif;
+  color: var(--christmas-cream);
+  text-shadow: 0 1px #593545;
+}
+
+.christmas-village-moon { --christmas-art-width: 8%; --christmas-art-left: 42%; --christmas-art-top: 0%; }
+.christmas-village-cloud { --christmas-art-width: 16%; --christmas-art-left: 73%; --christmas-art-top: 4%; opacity: .42; }
+.christmas-village-encore-stars { --christmas-art-width: 13%; --christmas-art-left: 28%; --christmas-art-top: 14%; opacity: .67; }
+.christmas-village-heart { --christmas-art-width: 3.3%; --christmas-art-left: 25%; --christmas-art-top: 20%; }
+.christmas-village-heart-two { --christmas-art-width: 3.5%; --christmas-art-left: 71%; --christmas-art-top: 19%; --christmas-motion-delay: -2.7s; }
+.christmas-village-sleigh > img { display: block; width: 100%; }
+.christmas-village-sleigh > .christmas-village-sleigh-trail {
+  position: absolute;
+  width: 99%;
+  right: 68%;
+  top: 27%;
+  z-index: -1;
+}
+.christmas-village-cottage-left,
+.christmas-village-cottage-right,
+.christmas-village-cottage-far,
+.christmas-village-lantern-left,
+.christmas-village-lantern-right {
+  background: radial-gradient(ellipse at 50% 64%, #ffd68e38, transparent 66%);
+}
+@media (max-width: 1080px) {
+  .christmas-forest-mini { left: 0; }
+  .christmas-forest-mini:nth-child(2) { right: 0; }
+  .christmas-forest-heading h2 { padding-inline: clamp(2rem, 8vw, 5rem); }
+}
+@media (max-width: 768px) {
+  .christmas-forest-stage {
+    height: clamp(420px, 91vw, 620px);
+    margin-top: -1.7rem;
+  }
+  .christmas-forest-art { left: var(--mx); top: var(--my); width: var(--mw); }
+  .christmas-forest-art--cane-left,
+  .christmas-forest-art--cane-right { width: max(var(--mw), 140px); }
+  .christmas-forest-art--cane-right { left: auto; right: -10%; }
+  .christmas-forest-art--hills { height: 71%; }
+  .christmas-forest-art--path { height: 57%; }
+  .christmas-forest-sign { left: 80%; top: 75%; width: 12%; }
+  .christmas-village-moon { --christmas-art-width: 12%; --christmas-art-left: 40%; --christmas-art-top: 2%; }
+  .christmas-village-cloud { --christmas-art-width: 19%; --christmas-art-left: 78%; --christmas-art-top: 4%; }
+  .christmas-village-heart,
+  .christmas-village-heart-two { --christmas-art-width: 5%; }
+}
+@media (max-width: 450px) {
+  .christmas-forest-heading h2 { padding-inline: .55rem; }
+  .christmas-forest-mini { top: -1.65rem; left: 1%; }
+  .christmas-forest-mini:nth-child(2) { right: 1%; }
+  .christmas-forest-stage { margin-top: -1rem; }
+}

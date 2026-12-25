@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 117 115">
+<defs><radialGradient id="gold" cx="32%" cy="23%" r="83%"><stop stop-color="#fff1bb"/><stop offset=".57" stop-color="#efbc74"/><stop offset="1" stop-color="#b77458"/></radialGradient><radialGradient id="light" cx="32%" cy="23%" r="83%"><stop stop-color="#fff9d7"/><stop offset=".57" stop-color="#ffe19a"/><stop offset="1" stop-color="#f2aa70"/></radialGradient><radialGradient id="moon-aura"><stop stop-color="#ffda9f" stop-opacity=".59"/><stop offset="1" stop-color="#ffda9f" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="59" cy="57" rx="57" ry="55" fill="url(#moon-aura)" />
+<path d="M70 14c-40-8-60 49-24 73 21 15 45 6 58-14-36 13-63-26-34-59Z" fill="url(#light)" stroke="#f3bc96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M52 25q-21 15-12 38" fill="none" stroke="#fff8d9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M86 26q1 6 7 7q-6 1 -7 7q-1 -6 -7 -7q6 -1 7 -7Z" fill="url(#gold)"/>
+</svg>
