@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 94 145">
+<defs><radialGradient id="snow" cx="32%" cy="23%" r="83%"><stop stop-color="#fff9ea"/><stop offset=".57" stop-color="#f2deee"/><stop offset="1" stop-color="#b8a1ca"/></radialGradient><radialGradient id="dark" cx="32%" cy="23%" r="83%"><stop stop-color="#745064"/><stop offset=".57" stop-color="#473345"/><stop offset="1" stop-color="#30243c"/></radialGradient><radialGradient id="light" cx="32%" cy="23%" r="83%"><stop stop-color="#fff9d7"/><stop offset=".57" stop-color="#ffe19a"/><stop offset="1" stop-color="#f2aa70"/></radialGradient><radialGradient id="aura"><stop stop-color="#ffc279" stop-opacity=".53"/><stop offset="1" stop-color="#ffc279" stop-opacity="0"/></radialGradient></defs>
+<style>
+.glow { transform-box: fill-box; transform-origin: center; animation: glow 4.8s ease-in-out 0s infinite; }
+@keyframes glow{19%,58%{opacity:.78}41%,81%{opacity:1}}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<ellipse cx="47" cy="60" rx="46" ry="51" fill="url(#aura)" />
+<path d="M35 24q-4-19 11-19 15 0 13 18" fill="none" stroke="#ca8b62" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="47" cy="135" rx="23" ry="8" fill="url(#snow)" />
+<path d="M42 91h10v42H42Z" fill="url(#dark)" stroke="#805168" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="glow"><path d="M24 44h47l-8 44H32Z" fill="url(#light)" stroke="#805168" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47 72 37 62c-7-7 4-13 10-6 6-7 17-1 10 6Z" fill="#fff7cb"/>
+</g><path d="M26 45l7 42m36-42-7 42M32 88h30M19 44h58L56 28H39Z" fill="url(#dark)" stroke="#805168" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 41q15-19 24-18 18-3 30 17-12 7-23 0-12 6-31 1Z" fill="url(#snow)" stroke="#805168" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

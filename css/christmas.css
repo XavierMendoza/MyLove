@@ -651,3 +651,274 @@
   .christmas-forest-mini:nth-child(2) { right: 1%; }
   .christmas-forest-stage { margin-top: -1rem; }
 }
+
+/* The held snow globe chapter stays in the source without taking up space. */
+.christmas-world [hidden] { display: none; }
+
+/* Santa's Naughty List */
+.christmas-list {
+  position: relative;
+  isolation: isolate;
+  padding-top: clamp(2.2rem, 5vw, 4.8rem);
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 55% 53%, #d095ad75, transparent 66%),
+    linear-gradient(transparent, #533468 20%, #795986 74%, transparent);
+}
+.christmas-list-heading {
+  position: relative;
+  z-index: 4;
+  width: min(calc(100% - 2rem), 68rem);
+  margin: 0 auto;
+}
+.christmas-list-heading h2 {
+  padding-inline: clamp(.5rem, 8vw, 6rem);
+  font-size: clamp(2.25rem, 5vw, 5rem);
+  text-shadow: 0 2px 19px #3b234a;
+}
+.christmas-list-heading em {
+  display: inline-block;
+  color: var(--christmas-pink);
+  font-weight: 400;
+  text-wrap: balance;
+}
+.christmas-list-holly {
+  position: absolute;
+  width: clamp(46px, 8vw, 96px);
+  top: 0;
+  pointer-events: none;
+}
+.christmas-list-holly--left { left: 4%; transform: rotate(-20deg); }
+.christmas-list-holly--right { right: 4%; transform: scaleX(-1) rotate(-20deg); }
+.christmas-list-heading-flourish {
+  display: block;
+  width: clamp(115px, 20vw, 237px);
+  margin: .85rem auto .3rem;
+  filter: brightness(1.4);
+}
+.christmas-list-stage {
+  position: relative;
+  width: min(100%, 1500px);
+  margin: 0 auto;
+  overflow: clip;
+}
+.christmas-list-scenery {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  mask-image: linear-gradient(#000 0 80%, transparent 100%);
+}
+.christmas-list-art {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: var(--w);
+}
+.christmas-list-art--hills { height: 80%; object-fit: fill; opacity: .77; }
+.christmas-list-art--cloud { opacity: .62; --christmas-motion-time: 10s; }
+.christmas-list-art--heart { --christmas-motion-time: 6s; }
+.christmas-list-art--heart:nth-of-type(even) { --christmas-motion-delay: -2.5s; }
+.christmas-list-art--cottage { background: radial-gradient(ellipse at 50% 66%, #ffc47854, transparent 67%); }
+.christmas-list-sign-label {
+  position: absolute;
+  top: 38.4%;
+  left: 8.4%;
+  width: 8%;
+  font: italic 600 clamp(.6rem, 1.3vw, 1.2rem)/.9 'Cormorant Garamond', Georgia, serif;
+  background: #946271;
+  border-radius: .4em;
+}
+.christmas-list-cast {
+  position: relative;
+  min-height: 615px;
+  padding: 2.1rem 0 5.6rem;
+}
+.christmas-list-parchment {
+  position: relative;
+  z-index: 2;
+  width: min(47%, 520px);
+  margin-left: 39%;
+  padding-block: 3.9rem 4.2rem;
+  padding-inline: clamp(38px, 6.65vw, 95px);
+  color: #61283d;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+.christmas-list-paper {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  pointer-events: none;
+}
+.christmas-list-bow {
+  position: absolute;
+  width: 29%;
+  left: 35.5%;
+  top: -5.5%;
+  pointer-events: none;
+}
+.christmas-list-parchment h3 {
+  margin: 0 auto;
+  color: #8d2548;
+  font-size: clamp(2rem, 3.4vw, 3.3rem);
+  font-weight: 700;
+  line-height: .91;
+  text-wrap: balance;
+}
+.christmas-list-flourish {
+  display: block;
+  width: 67%;
+  max-height: 26px;
+  margin: .45rem auto .2rem;
+}
+.christmas-list-name {
+  margin: 0;
+  font-size: clamp(1.9rem, 3.15vw, 3rem);
+  font-weight: 700;
+  line-height: 1;
+}
+.christmas-list-reasons {
+  margin: .7rem 0 0;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+  font-size: clamp(1.16rem, 2vw, 1.65rem);
+  font-weight: 700;
+  line-height: 1.06;
+}
+.christmas-list-reasons li {
+  display: grid;
+  grid-template-columns: .93em 1fr;
+  gap: .4em;
+  align-items: start;
+  border-bottom: 1px solid #b96a6745;
+  padding: .27em 0;
+}
+.christmas-list-reasons svg {
+  width: 1em;
+  height: 1em;
+  color: #a22b4a;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.christmas-list-finish {
+  margin: .42rem -.25rem 0;
+  color: #a12851;
+  font-size: clamp(1.28rem, 2.2vw, 2.1rem);
+  font-style: italic;
+  font-weight: 700;
+  line-height: 1.02;
+}
+.christmas-list-santa,
+.christmas-list-reaction {
+  position: absolute;
+  pointer-events: none;
+}
+.christmas-list-santa {
+  z-index: 3;
+  top: 8%;
+  left: 11%;
+  width: 34%;
+}
+.christmas-list-reaction { z-index: 3; width: 17%; }
+.christmas-list-reaction--green { top: 47%; left: 8%; }
+.christmas-list-reaction--pink { top: 48%; left: 77%; }
+.christmas-list-elf { display: block; width: 100%; }
+.christmas-list-magic {
+  position: absolute;
+  z-index: 3;
+  inset: 0;
+  pointer-events: none;
+}
+.christmas-list-magic-heart { position: absolute; width: 6%; left: 72%; top: 10%; }
+.christmas-list-magic-stars { position: absolute; width: 13%; left: 67%; top: 80%; }
+
+@media (max-width: 850px) {
+  .christmas-list-heading h2 { padding-inline: 1rem; }
+  .christmas-list-holly { top: -1.2rem; }
+  .christmas-list-holly--left { left: 1%; }
+  .christmas-list-holly--right { right: 1%; }
+  .christmas-list-cast {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: .25rem;
+    align-items: end;
+    min-height: 0;
+    padding: 1.8rem 0 2.7rem;
+  }
+  .christmas-list-parchment {
+    grid-area: 1 / 1 / 2 / -1;
+    width: min(calc(100% - .5rem), 490px);
+    margin: 0 auto;
+    padding: 3.35rem clamp(49px, 18.2vw, 85px) 3.65rem;
+  }
+  .christmas-list-santa, .christmas-list-reaction {
+    position: relative;
+    inset: auto;
+    width: min(100%, 166px);
+    margin: -.1rem auto 0;
+  }
+  .christmas-list-santa { grid-area: 2 / 2; }
+  .christmas-list-reaction--green { grid-area: 2 / 1; width: min(100%, 111px); }
+  .christmas-list-reaction--pink { grid-area: 2 / 3; width: min(100%, 111px); }
+  .christmas-list-reasons { font-size: clamp(1.17rem, 3.65vw, 1.55rem); }
+  .christmas-list-art--cottage { --y: 60% !important; }
+  .christmas-list-art--sign { --y: 54% !important; }
+  .christmas-list-sign-label { top: 56.2%; }
+  .christmas-list-art--hills { top: 40%; height: 61%; }
+  .christmas-list-magic-heart { left: 89%; }
+  .christmas-list-magic-stars { top: 84%; left: 82%; }
+}
+@media (max-width: 400px) {
+  .christmas-list-heading h2 { padding-inline: 0; }
+  .christmas-list-holly { width: 42px; top: -1.5rem; }
+  .christmas-list-parchment { padding-inline: 16.5%; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .christmas-list--pending .christmas-list-parchment,
+  .christmas-list--pending .christmas-list-magic { opacity: 0; }
+  .christmas-list--revealing .christmas-list-paper,
+  .christmas-list--revealing .christmas-list-bow {
+    transform-origin: top center;
+    animation: christmas-list-unroll 750ms cubic-bezier(.22,.76,.37,1) both;
+  }
+  .christmas-list--revealing .christmas-list-bow {
+    animation: christmas-list-unroll 750ms cubic-bezier(.22,.76,.37,1) both,
+      christmas-sway 6s ease-in-out 750ms infinite;
+  }
+  .christmas-list--revealing .christmas-list-parchment > :is(h3, p, ul, .christmas-list-flourish),
+  .christmas-list--revealing .christmas-list-reasons li,
+  .christmas-list--revealing .christmas-list-magic {
+    animation: christmas-list-appear .32s ease-out var(--christmas-list-delay, .73s) both;
+  }
+  .christmas-list--revealing .christmas-list-reasons { animation: none !important; }
+  .christmas-list--revealing .christmas-list-name { --christmas-list-delay: 1.04s; }
+  .christmas-list--revealing .christmas-list-reasons li:nth-child(1) { --christmas-list-delay: 1.32s; }
+  .christmas-list--revealing .christmas-list-reasons li:nth-child(2) { --christmas-list-delay: 1.62s; }
+  .christmas-list--revealing .christmas-list-reasons li:nth-child(3) { --christmas-list-delay: 1.92s; }
+  .christmas-list--revealing .christmas-list-reasons li:nth-child(4) { --christmas-list-delay: 2.22s; }
+  .christmas-list--revealing .christmas-list-finish { --christmas-list-delay: 3.06s; }
+  .christmas-list--revealing .christmas-list-magic { --christmas-list-delay: 3.42s; }
+  .christmas-list--revealing .christmas-list-reasons path {
+    stroke-dasharray: 1;
+    animation: christmas-list-check .32s ease-out calc(var(--christmas-list-delay) + .11s) both;
+  }
+}
+@keyframes christmas-list-unroll {
+  from { transform: scaleY(.075); opacity: .3; }
+  to { transform: scaleY(1); opacity: 1; }
+}
+@keyframes christmas-list-appear {
+  from { opacity: 0; transform: translateY(7px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes christmas-list-check {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
