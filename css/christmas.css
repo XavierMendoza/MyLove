@@ -1242,3 +1242,247 @@
   .christmas-rose-fallen { width: 15%; left: 67%; top: 85%; }
   .christmas-rose-track { width: 3.1%; }
 }
+
+/* Christmas love letter. The flap, seal, paper and heart timings follow Halloween. */
+.christmas-letter {
+  position: relative;
+  isolation: isolate;
+  padding: clamp(1.5rem, 4vw, 3.75rem) 0 clamp(3rem, 7vw, 7rem);
+  background:
+    radial-gradient(ellipse at 50% 22%, #b67cbb5c, transparent 64%),
+    linear-gradient(transparent, #422957 14%, #62436b 67%, transparent);
+}
+.christmas-letter-scene {
+  position: relative;
+  width: min(100%, 1500px);
+  margin-inline: auto;
+}
+.christmas-letter-scenery {
+  position: absolute;
+  inset: 0 0 auto;
+  height: clamp(370px, 56vw, 735px);
+  overflow: clip;
+  pointer-events: none;
+  mask-image: linear-gradient(#000 74%, transparent);
+}
+.christmas-letter-art {
+  display: block;
+  position: absolute;
+  width: var(--w);
+  left: var(--x);
+  top: var(--y);
+}
+.christmas-letter-art--snow { height: 57%; object-fit: fill; opacity: .82; }
+.christmas-letter-art--heart { --christmas-motion-time: 8.8s; --christmas-motion-delay: -2.7s; }
+.christmas-letter-art--cottage { background: radial-gradient(ellipse at 50% 65%, #ffdc9a4d, transparent 69%); }
+.christmas-letter-canopy {
+  position: absolute;
+  top: -4%;
+  width: 35%;
+}
+.christmas-letter-canopy > img { display: block; width: 100%; }
+.christmas-letter-canopy > img:last-child { position: absolute; top: 14%; left: 1%; width: 89%; }
+.christmas-letter-canopy--left { left: -2%; transform: rotate(-4deg); }
+.christmas-letter-canopy--right { right: -2%; transform: scaleX(-1) rotate(-4deg); }
+.christmas-letter-disclosure {
+  position: relative;
+  width: min(calc(100% - 2rem), 52rem);
+  margin-inline: auto;
+  padding-top: clamp(4.4rem, 11vw, 10rem);
+  text-align: center;
+}
+.christmas-letter-toggle {
+  display: inline-grid;
+  justify-items: center;
+  gap: clamp(.9rem, 3vw, 1.6rem);
+  width: min(100%, 39rem);
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--christmas-cream);
+  font: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+  scroll-margin-top: 2rem;
+}
+.christmas-letter-envelope {
+  position: relative;
+  isolation: isolate;
+  perspective: 900px;
+  display: block;
+  width: 100%;
+  aspect-ratio: 600 / 376;
+  border: 2px solid #c08c62;
+  border-radius: .7rem;
+  background:
+    radial-gradient(ellipse at 51% 77%, #fff3d8 1%, #efd0af 71%, #cc956f 100%);
+  box-shadow: 0 18px 55px #2a163bb5, 0 0 24px #ffd39a30;
+}
+.christmas-letter-front {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: .6rem;
+  background:
+    radial-gradient(ellipse at 48% 95%, #fff0cf, #e4b694 80%);
+  clip-path: polygon(0 0, 50% 59%, 100% 0, 100% 100%, 0 100%);
+}
+.christmas-letter-front::after,
+.christmas-letter-paper::before {
+  content: '';
+  position: absolute;
+  border: 1px solid #cba175;
+  border-radius: .4rem;
+  pointer-events: none;
+}
+.christmas-letter-front::after { inset: 7px; }
+.christmas-letter-flap {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 3;
+  height: 60%;
+  transform-origin: top;
+  transition: transform 650ms ease, background-color 650ms ease;
+  background-color: transparent;
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+}
+.christmas-letter-flap img { display: block; width: 100%; height: 100%; }
+.christmas-letter-inscription {
+  position: absolute;
+  top: 13%;
+  left: 20%;
+  width: 60%;
+  z-index: 4;
+  color: #5a2e65;
+  font: italic 600 clamp(1.4rem, 4.75vw, 3.6rem)/.91 'Cormorant Garamond', Georgia, serif;
+  text-wrap: balance;
+  transition: opacity 250ms ease;
+}
+.christmas-letter-corner {
+  position: absolute;
+  z-index: 2;
+  bottom: 4%;
+  width: 12%;
+  pointer-events: none;
+}
+.christmas-letter-corner--left { left: 4%; transform: scaleY(-1); }
+.christmas-letter-corner--right { right: 4%; transform: scale(-1); }
+.christmas-letter-ribbon {
+  position: absolute;
+  top: 44%;
+  left: -1.5%;
+  width: 103%;
+  z-index: 4;
+  transform-origin: center top;
+  animation: christmas-letter-ribbon 7.2s ease-in-out -2s infinite;
+  pointer-events: none;
+}
+.christmas-letter-seal {
+  position: absolute;
+  z-index: 5;
+  width: 18%;
+  top: 46%;
+  left: 41%;
+  transition: opacity 250ms ease;
+  animation: christmas-letter-wax 5s ease-in-out -1s infinite;
+}
+.christmas-letter-instruction {
+  display: grid;
+  place-items: center;
+  min-height: 48px;
+  min-width: 9.2rem;
+  padding: .35rem 1.25rem;
+  border-block: 1px solid #e3b57589;
+  color: var(--christmas-gold);
+  background: #38214772;
+  text-shadow: 0 0 15px #ffcb8d75;
+  font: italic 600 clamp(1.35rem, 2.7vw, 2rem)/1.2 'Cormorant Garamond', Georgia, serif;
+}
+.christmas-letter-toggle:hover .christmas-letter-instruction { background: #583366; }
+.christmas-letter-effects { position: absolute; inset: 0; z-index: 6; pointer-events: none; }
+.christmas-letter-release {
+  position: absolute;
+  left: var(--heart-left);
+  top: 21%;
+  width: clamp(20px, 4vw, 40px);
+  opacity: 0;
+}
+.christmas-letter--open .christmas-letter-flap { transform: rotateX(170deg); background-color: #dfbdd1; }
+.christmas-letter--open .christmas-letter-seal,
+.christmas-letter--open .christmas-letter-inscription,
+.christmas-letter--open .christmas-letter-ribbon { opacity: 0; transition: opacity 250ms ease; }
+.christmas-letter--open .christmas-letter-release {
+  animation: christmas-letter-release 2s ease-out var(--heart-delay) both;
+}
+.christmas-letter-paper {
+  position: relative;
+  z-index: 2;
+  margin: 28px auto 0;
+  padding: clamp(2rem, 6vw, 4.25rem) clamp(1.25rem, 5vw, 3.65rem) 1.5rem;
+  border: 1px solid #bb875d;
+  border-radius: .55rem;
+  background:
+    radial-gradient(circle at 31% 24%, #bc875326 .52px, transparent .8px) 0 0 / 12px 13px,
+    linear-gradient(100deg, #f1d2ae, #fff0d6 13%, #fff2dc 84%, #f1d2b1);
+  color: #492646;
+  box-shadow: 0 18px 46px #2914387d;
+  text-align: start;
+}
+.christmas-letter-paper::before {
+  inset: 8px;
+  background: url('../assets/christmas/decorations/letter-paper-corner.svg')
+    left top / clamp(18px, 4vw, 48px) auto no-repeat;
+}
+.christmas-letter-paper::after {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  background: url('../assets/christmas/decorations/letter-paper-corner.svg')
+    left top / clamp(18px, 4vw, 48px) auto no-repeat;
+  transform: rotate(180deg);
+  pointer-events: none;
+}
+.christmas-letter--open .christmas-letter-paper { animation: christmas-letter-unfold 600ms ease both; }
+.christmas-letter-paper-bow {
+  position: absolute;
+  width: clamp(100px, 25%, 192px);
+  left: 50%;
+  top: 0;
+  transform: translate(-50%, -42%);
+  pointer-events: none;
+}
+.christmas-letter-paper p {
+  margin: 0;
+  overflow-wrap: break-word;
+  font: 500 clamp(1.19rem, 2.3vw, 1.57rem)/1.57 'Cormorant Garamond', Georgia, serif;
+}
+.christmas-letter-paper-heart { display: block; width: 48px; margin: .85rem auto 0; }
+@keyframes christmas-letter-ribbon { 50% { transform: rotate(2deg) translateY(-2px); } }
+@keyframes christmas-letter-wax { 50% { filter: drop-shadow(0 0 7px #df9af0b5); } }
+@keyframes christmas-letter-unfold {
+  from { opacity: 0; transform: translateY(22px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes christmas-letter-release {
+  0% { opacity: 0; transform: translate(0, 0); }
+  20% { opacity: 1; }
+  100% { opacity: 0; transform: translate(var(--heart-drift), -100px); }
+}
+@media (max-width: 650px) {
+  .christmas-letter-disclosure { width: min(calc(100% - 1.25rem), 32rem); }
+  .christmas-letter-toggle { width: calc(100% - 1rem); }
+  .christmas-letter-scenery { height: clamp(360px, 81vw, 500px); }
+  .christmas-letter-art--sparkle-heart { width: 27%; left: 36.5%; }
+  .christmas-letter-art--tree { width: 29%; }
+  .christmas-letter-art--lantern { width: 17%; }
+  .christmas-letter-art--presents { width: 24%; top: 73%; }
+  .christmas-letter-canopy { width: 42%; top: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .christmas-letter .christmas-letter-flap,
+  .christmas-letter .christmas-letter-seal,
+  .christmas-letter .christmas-letter-inscription,
+  .christmas-letter .christmas-letter-ribbon { transition: none; animation: none; }
+  .christmas-letter--open .christmas-letter-paper,
+  .christmas-letter--open .christmas-letter-release { animation: none; }
+}

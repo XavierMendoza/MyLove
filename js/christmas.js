@@ -29,3 +29,22 @@ if (naughtyList && 'IntersectionObserver' in window && !reducedMotion.matches) {
     naughtyList.classList.remove('christmas-list--pending', 'christmas-list--revealing');
   }, { once: true });
 }
+
+const christmasLetter = document.getElementById('christmas-letter');
+const christmasLetterToggle = christmasLetter?.querySelector('.christmas-letter-toggle');
+const christmasLetterMessage = document.getElementById('christmas-letter-message');
+const christmasLetterInstruction = christmasLetterToggle?.querySelector('.christmas-letter-instruction');
+
+if (christmasLetterToggle && christmasLetterMessage && christmasLetterInstruction) {
+  christmasLetterToggle.addEventListener('click', () => {
+    const isOpen = christmasLetterToggle.getAttribute('aria-expanded') !== 'true';
+    christmasLetterToggle.setAttribute('aria-expanded', String(isOpen));
+    christmasLetterMessage.hidden = !isOpen;
+    christmasLetterInstruction.textContent = isOpen ? 'Close my letter' : 'Click to open';
+    christmasLetter.classList.toggle('christmas-letter--open', isOpen);
+  });
+
+  // The complete letter is visible by default, including when this script cannot load.
+  christmasLetterMessage.hidden = true;
+  christmasLetterToggle.hidden = false;
+}

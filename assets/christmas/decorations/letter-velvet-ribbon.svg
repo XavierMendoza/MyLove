@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 172">
+  <defs>
+    <linearGradient id="christmas-envelope-velvet" x1="0" x2="0.24" y2="1">
+      <stop stop-color="#d397e5"/>
+      <stop offset=".38" stop-color="#8651a1"/>
+      <stop offset=".75" stop-color="#5b2c78"/>
+      <stop offset="1" stop-color="#40234f"/>
+    </linearGradient>
+  </defs>
+  <path d="M305 61q-27 52-67 90l25-4 6 24q38-38 57-103Z" fill="url(#christmas-envelope-velvet)" stroke="#c89569" stroke-width="1.8"/>
+  <path d="M315 61q27 52 67 90l-25-4-6 24q-38-38-57-103Z" fill="url(#christmas-envelope-velvet)" stroke="#c89569" stroke-width="1.8"/>
+  <path d="M289 82q-12 30-33 60m77-60q15 33 32 55" fill="none" stroke="#c387cb" stroke-width="2"/>
+  <path d="M8 56Q37 7 89 34c45 28 82 64 145 47q41-11 76-13 38 1 76 13c63 17 100-19 145-47q52-27 81 22l-8 25q-32-31-70-9-91 62-154 36-35-13-70-15-37 2-70 15-63 26-154-36-37-23-70 9Z" fill="url(#christmas-envelope-velvet)" stroke="#dfa975" stroke-width="2"/>
+  <path d="M12 58q34-39 76-21c44 24 94 64 148 48m148 0c54 16 104-24 148-48q42-18 76 21" fill="none" stroke="#e8b3ec" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M15 80q33-33 72-8m448 0q39-25 69 8" fill="none" stroke="#4f305e" stroke-width="2" stroke-linecap="round"/>
+</svg>
