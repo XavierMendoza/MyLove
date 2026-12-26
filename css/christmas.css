@@ -355,11 +355,8 @@
 .christmas-chapter:nth-of-type(2n + 1) h2 { color: var(--christmas-cream); }
 .christmas-chapter:nth-of-type(2n) h2 { color: var(--christmas-pink); }
 
-.christmas-finale {
-  background: radial-gradient(ellipse at 50% 65%, #ffe1a034, transparent 60%);
-}
-
 .christmas-footer {
+  background: #39244c;
   position: relative;
   padding: 0 1.25rem 4rem;
   text-align: center;
@@ -1485,4 +1482,144 @@
   .christmas-letter .christmas-letter-ribbon { transition: none; animation: none; }
   .christmas-letter--open .christmas-letter-paper,
   .christmas-letter--open .christmas-letter-release { animation: none; }
+}
+
+/* Final chapter. Keep the letter and both messages in normal document flow. */
+.christmas-finale {
+  background: linear-gradient(transparent, #402851 10%, #624381 22%, #da86b5 48%, #76497c 72%, #39244c 89%);
+  color: var(--christmas-cream);
+  text-align: center;
+  font: 500 clamp(2.3rem, 5vw, 5rem)/1.06 'Cormorant Garamond', Georgia, serif;
+}
+
+.christmas-finale-heading,
+.christmas-finale-closing {
+  position: relative;
+  z-index: 1;
+  padding: clamp(2rem, 5vw, 4.5rem) 1rem 0;
+  text-wrap: balance;
+  text-shadow: 0 2px 12px #2d164d, 0 0 22px #ffcf852e;
+}
+
+.christmas-finale h2 { font-size: inherit; }
+.christmas-finale p { margin: 0; }
+.christmas-finale p:last-child {
+  font-size: max(1.5rem, .62em);
+  color: #ffd2e2;
+  margin-top: .35em;
+  line-height: 1.16;
+}
+
+/* A single coordinate system for the snow line, foot shadows and figures. */
+.christmas-finale-scene {
+  position: relative;
+  isolation: isolate;
+  width: min(100%, 1600px);
+  aspect-ratio: 1536 / 1130;
+  margin: .3em auto 0;
+  overflow: clip;
+  pointer-events: none;
+  user-select: none;
+  background: radial-gradient(ellipse at 50% 58%, #ffca8d96, transparent 57%);
+  mask-image: linear-gradient(transparent, #000 1.6%, #000 88%, transparent);
+}
+
+.christmas-finale-scene > * {
+  position: absolute;
+  display: block;
+  width: var(--w, 100%);
+  left: var(--x, 0%);
+  top: var(--y, 0%);
+  height: auto;
+}
+
+.christmas-finale-village {
+  opacity: .87;
+  filter: drop-shadow(0 0 14px #ffb77691);
+}
+.christmas-finale-pines { filter: hue-rotate(24deg) saturate(.75); }
+.christmas-finale-mirror { transform: scaleX(-1); }
+.christmas-finale-reflection {
+  --y: 75%;
+  height: 22%;
+  background:
+    radial-gradient(ellipse 21% 11% at 47% 58%, #704078bf 25%, transparent),
+    radial-gradient(ellipse closest-side, #fff5c8ef 22%, #ffe6bc87 60%, transparent);
+}
+
+.christmas-finale-snow {
+  width: 100%;
+  opacity: .85;
+  mask-image: linear-gradient(#000 62%, transparent 84%);
+}
+.christmas-finale-pair,
+.christmas-finale-rose {
+  top: auto;
+  bottom: 11%;
+  width: 39%;
+  left: 27%;
+  filter: drop-shadow(0 0 5px #ffbe68a6);
+}
+
+.christmas-finale-rose {
+  width: 19%;
+  left: 39%;
+  bottom: 10.2%;
+  filter: drop-shadow(0 2px 2px #502a5673);
+}
+
+.christmas-finale-heart { --rise: 6s; --offset: -2s; }
+.christmas-finale-heart:nth-last-child(2) { --rise: 7s; --offset: -4.4s; }
+.christmas-finale-heart:nth-last-child(3) { --rise: 6.8s; --offset: -1.5s; }
+.christmas-finale-heart:last-child { --rise: 8s; --offset: -6.1s; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .christmas-finale-reflection { animation: christmas-finale-warmth 7.5s ease-in-out infinite; }
+  .christmas-finale-heart { animation: christmas-finale-rise var(--rise) ease-in-out var(--offset) infinite; }
+}
+
+@keyframes christmas-finale-warmth {
+  50% { opacity: .76; }
+}
+
+@keyframes christmas-finale-rise {
+  0% { transform: translateY(40%); opacity: 0; }
+  28%, 66% { opacity: .94; }
+  100% { transform: translate(15%, -155%); opacity: 0; }
+}
+
+.christmas-finale-closing {
+  padding-block: 0 clamp(2rem, 5vw, 5rem);
+  letter-spacing: -.025em;
+}
+
+.christmas-finale-closing img {
+  width: clamp(10rem, 25vw, 22rem);
+  display: block;
+  margin: 0 auto .35em;
+  filter: brightness(1.35) drop-shadow(0 0 7px #ffbf7277);
+}
+
+@media (min-width: 1601px) {
+  .christmas-finale-scene {
+    mask-image: linear-gradient(transparent, #000 1.6%, #000 88%, transparent),
+      linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+    mask-composite: intersect;
+  }
+}
+
+/* Recompose the village in portrait, bringing the family much closer. */
+@media (max-width: 800px) {
+  .christmas-finale { font-size: clamp(2.15rem, 7.8vw, 3.6rem); }
+  .christmas-finale-scene { aspect-ratio: 900 / 1230; }
+  .christmas-finale-layer {
+    width: var(--mw);
+    top: var(--my);
+    left: var(--mx);
+  }
+  .christmas-finale-hills,
+  .christmas-finale-snow { left: -43%; width: 186%; }
+  .christmas-finale-pair { width: 65%; left: 14%; }
+  .christmas-finale-rose { width: 33%; left: 34%; }
+  .christmas-finale-reflection { transform: scaleX(1.6); }
 }

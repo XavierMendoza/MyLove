@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 460" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+  <radialGradient id="frame" cx=".38" cy=".28" r=".79"><stop offset="0.0" stop-color="#a95f61"/><stop offset="0.5" stop-color="#61324c"/><stop offset="1.0" stop-color="#2e2139"/></radialGradient>
+  <linearGradient id="snow" x2="0" y2="1"><stop offset="0.0" stop-color="#fff6da"/><stop offset="0.5" stop-color="#f9d7e2"/><stop offset="1.0" stop-color="#b795c2"/></linearGradient>
+  <radialGradient id="aura" cx=".5" cy=".5" r=".5"><stop offset="0.0" stop-color="#fff7a7"/><stop offset="0.5" stop-color="#ffb244"/><stop offset="1.0" stop-color="#f78932" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glass" cx=".38" cy=".28" r=".79"><stop offset="0.0" stop-color="#ffffcd"/><stop offset="0.5" stop-color="#ffd05b"/><stop offset="1.0" stop-color="#f48532"/></radialGradient>
+</defs>
+<style>
+.flame { animation: flicker 3.7s ease-in-out infinite; }
+@keyframes flicker { 20%, 69% { opacity: .63; } 36%, 74% { opacity: .92; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+  <ellipse cx="108" cy="441" rx="58" ry="8" fill="#5a4877" opacity="0.45"/>
+  <path d="M97 174H119L126 391Q135 398 138 403L145 439Q108 450 71 439L78 401L92 390Z" fill="url(#frame)" stroke="#4a2b46" stroke-width="3"/>
+  <path d="M102 220L99 383M85 412V429" fill="none" stroke="#bd7686" stroke-width="3"/>
+  <path d="M76 407Q72 397 90 388Q118 380 141 396Q153 411 122 405Q100 414 76 407Z" fill="url(#snow)"/>
+  <path d="M85 390Q84 366 131 382L134 392Q114 399 85 390Z" fill="url(#frame)"/>
+  <path d="M46 99L72 201H143L170 99Z" fill="url(#glass)" stroke="#592d41" stroke-width="8"/>
+  <path d="M74 192L144 192Q151 215 127 214Q126 242 108 242Q88 241 91 214Q64 211 74 192Z" fill="url(#frame)"/>
+<g class="flame">
+  <ellipse cx="108" cy="147" rx="108" ry="137" fill="url(#aura)" opacity="0.58"/>
+  <path d="M108 182Q65 148 88 141Q99 139 108 151Q117 135 129 142Q147 153 108 182" fill="#fffbd6"/>
+</g>
+  <path d="M108 96V197M77 207H137" fill="none" stroke="#9d533d" stroke-width="5"/>
+  <path d="M36 108Q32 92 56 77Q74 61 98 60L100 46C66 16 145 17 116 46V59Q156 65 180 101Q182 111 169 112Q107 93 36 108Z" fill="url(#frame)" stroke="#512c44" stroke-width="3"/>
+  <path d="M43 87Q47 71 67 68Q82 45 102 49Q123 43 146 64Q175 66 178 95Q157 87 140 91Q112 84 93 89Q77 83 43 94Z" fill="url(#snow)"/>
+  <path d="M56 79Q87 50 102 53M108 53Q123 51 140 66" fill="none" stroke="#fff9d6" stroke-width="4"/>
+  <ellipse cx="108" cy="139" rx="107" ry="115" fill="url(#aura)" opacity="0.24"/>
+</svg>
